@@ -75,7 +75,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
-          curl -fsSL "https://download.blender.org/release/Blender5.2/blender-5.2.3-linux-x64.tar.xz" -o /tmp/blender-5.2.3-linux-x64.tar.xz
+          curl -fsSL "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2/blender-5.2.3-linux-x64.tar.xz" -o /tmp/blender-5.2.3-linux-x64.tar.xz || curl -fsSL "https://mirrors.dotsrc.org/blender/release/Blender5.2/blender-5.2.3-linux-x64.tar.xz" -o /tmp/blender-5.2.3-linux-x64.tar.xz
           sudo tar -xJf /tmp/blender-5.2.3-linux-x64.tar.xz -C /opt
           sudo ln -sf /opt/blender-5.2.3-linux-x64/blender /usr/local/bin/blender
 
