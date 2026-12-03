@@ -110,8 +110,9 @@ jobs:
           merge-multiple: true
       - name: Stitch 20 chunks + mux audio
         run: |
-          ls -1 chunks/chunk_*.mp4 | sort -V | sed "s/^/file '/; s/$/'/" > concat.txt
-          AUDIO="${{ inputs.project }}/audio/clean.wav"
+          ls -1 chunks/chunk_*.mp4 | sort -V | awk '{print "file '" $0 "'"}' > concat.txt
+          AUDIO="${{ inputs.project }}/audio/mix.wav"
+          if [ ! -f "$AUDIO" ]; then AUDIO="${{ inputs.project }}/audio/clean.wav"; fi
           if [ -f "$AUDIO" ]; then
             ffmpeg -y -f concat -safe 0 -i concat.txt -i "$AUDIO" -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest final_render.mp4
           else
