@@ -1,0 +1,277 @@
+{
+ "note": "Henry Molaison (ar): free textures drawn in code (no picture service). tile = D covered by one repeat. Decals multiply.",
+ "files": {
+  "bedroom_wall.jpg": {
+   "tile": [
+    4,
+    4
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "home2_wall.jpg": {
+   "tile": [
+    3,
+    3
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "or_wall.jpg": {
+   "tile": [
+    4,
+    4
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "ward_wall.jpg": {
+   "tile": [
+    4,
+    4
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "ceiling_tile.jpg": {
+   "tile": [
+    4,
+    4
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "floor_planks.jpg": {
+   "tile": [
+    3,
+    3
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "rug.jpg": {
+   "tile": [
+    2,
+    2
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "concrete.jpg": {
+   "tile": [
+    4,
+    4
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "rust_plate.jpg": {
+   "tile": [
+    4,
+    4
+   ],
+   "seamless": true,
+   "source": "flow"
+  },
+  "decals.png": {
+   "grid": [
+    6,
+    6
+   ],
+   "cellOrder": "row by row, top-left first: cell c is at column c % 6, row floor(c / 6)",
+   "blend": "multiply",
+   "source": "flow",
+   "damp": "cells 18-23 have their heavy end at the cell top: keep spin near 0 so they run down",
+   "made": [
+    "crack",
+    "damp",
+    "grime",
+    "scuff",
+    "splatter",
+    "stain"
+   ]
+  }
+ },
+ "decals": [
+  {
+   "cell": 0,
+   "name": "grime_a",
+   "kind": "grime"
+  },
+  {
+   "cell": 1,
+   "name": "grime_b",
+   "kind": "grime"
+  },
+  {
+   "cell": 2,
+   "name": "grime_c",
+   "kind": "grime"
+  },
+  {
+   "cell": 3,
+   "name": "grime_d",
+   "kind": "grime"
+  },
+  {
+   "cell": 4,
+   "name": "grime_e",
+   "kind": "grime"
+  },
+  {
+   "cell": 5,
+   "name": "grime_f",
+   "kind": "grime"
+  },
+  {
+   "cell": 6,
+   "name": "stain_a",
+   "kind": "stain"
+  },
+  {
+   "cell": 7,
+   "name": "stain_b",
+   "kind": "stain"
+  },
+  {
+   "cell": 8,
+   "name": "stain_c",
+   "kind": "stain"
+  },
+  {
+   "cell": 9,
+   "name": "stain_d",
+   "kind": "stain"
+  },
+  {
+   "cell": 10,
+   "name": "stain_e",
+   "kind": "stain"
+  },
+  {
+   "cell": 11,
+   "name": "stain_f",
+   "kind": "stain"
+  },
+  {
+   "cell": 12,
+   "name": "scuff_a",
+   "kind": "scuff"
+  },
+  {
+   "cell": 13,
+   "name": "scuff_b",
+   "kind": "scuff"
+  },
+  {
+   "cell": 14,
+   "name": "scuff_c",
+   "kind": "scuff"
+  },
+  {
+   "cell": 15,
+   "name": "scuff_d",
+   "kind": "scuff"
+  },
+  {
+   "cell": 16,
+   "name": "scuff_e",
+   "kind": "scuff"
+  },
+  {
+   "cell": 17,
+   "name": "scuff_f",
+   "kind": "scuff"
+  },
+  {
+   "cell": 18,
+   "name": "damp_a",
+   "kind": "damp"
+  },
+  {
+   "cell": 19,
+   "name": "damp_b",
+   "kind": "damp"
+  },
+  {
+   "cell": 20,
+   "name": "damp_c",
+   "kind": "damp"
+  },
+  {
+   "cell": 21,
+   "name": "damp_d",
+   "kind": "damp"
+  },
+  {
+   "cell": 22,
+   "name": "damp_e",
+   "kind": "damp"
+  },
+  {
+   "cell": 23,
+   "name": "damp_f",
+   "kind": "damp"
+  },
+  {
+   "cell": 24,
+   "name": "crack_a",
+   "kind": "crack"
+  },
+  {
+   "cell": 25,
+   "name": "crack_b",
+   "kind": "crack"
+  },
+  {
+   "cell": 26,
+   "name": "crack_c",
+   "kind": "crack"
+  },
+  {
+   "cell": 27,
+   "name": "crack_d",
+   "kind": "crack"
+  },
+  {
+   "cell": 28,
+   "name": "crack_e",
+   "kind": "crack"
+  },
+  {
+   "cell": 29,
+   "name": "crack_f",
+   "kind": "crack"
+  },
+  {
+   "cell": 30,
+   "name": "splat_a",
+   "kind": "splatter"
+  },
+  {
+   "cell": 31,
+   "name": "splat_b",
+   "kind": "splatter"
+  },
+  {
+   "cell": 32,
+   "name": "splat_c",
+   "kind": "splatter"
+  },
+  {
+   "cell": 33,
+   "name": "splat_d",
+   "kind": "splatter"
+  },
+  {
+   "cell": 34,
+   "name": "splat_e",
+   "kind": "splatter"
+  },
+  {
+   "cell": 35,
+   "name": "splat_f",
+   "kind": "splatter"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "source": "procedural",
+ "kind": "carpet",
+ "wraps": true,
+ "spec": {
+  "kind": "carpet",
+  "colors": [
+   [
+    0.55,
+    0.45,
+    0.32
+   ],
+   [
+    0.4,
+    0.3,
+    0.2
+   ]
+  ],
+  "dirt": 0.4,
+  "scale": 1.0,
+  "seed": 7
+ }
+}

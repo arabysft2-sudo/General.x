@@ -1,0 +1,10 @@
+{
+ "source": "procedural",
+ "kind": "grime",
+ "marks": 6,
+ "layout": "3 x 2 on white",
+ "spec": {
+  "kind": "grime",
+  "seed": 12
+ }
+}

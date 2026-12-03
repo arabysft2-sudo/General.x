@@ -1,0 +1,10 @@
+{
+ "source": "procedural",
+ "kind": "scuffs",
+ "marks": 6,
+ "layout": "3 x 2 on white",
+ "spec": {
+  "kind": "scuffs",
+  "seed": 13
+ }
+}
