@@ -50,7 +50,13 @@ function invokeAgent(engine, promptText) {
   if (engine === 'qwen-code') {
     return runCmd('qwen', ['-p', promptText, '--yolo']);
   }
-  throw new Error(`Unsupported agent engine: ${engine} (use claude-code | gemini-cli | codex | qwen-code)`);
+  if (engine === 'kilo') {
+    return runCmd('kilo', ['run', '--auto', promptText]);
+  }
+  if (engine === 'opencode') {
+    return runCmd('opencode', ['run', '--auto', promptText]);
+  }
+  throw new Error(`Unsupported agent engine: ${engine} (use kilo | opencode | codex | claude-code | gemini-cli | qwen-code)`);
 }
 
 function buildPassPrompt(passNum, projRel, lang, retryFeedback = '') {
@@ -148,7 +154,7 @@ async function main() {
   const { pos, opt } = parseArgs(process.argv.slice(2));
   const projRel = pos[0];
   if (!projRel) {
-    console.error('Usage: node scripts/run_autonomous_agent.mjs <project_dir> [--engine claude-code|gemini-cli|codex|qwen-code] [--start-pass 1..5] [--end-pass 1..5] [--lang ar] [--max-retries 2]');
+    console.error('Usage: node scripts/run_autonomous_agent.mjs <project_dir> [--engine kilo|opencode|codex|claude-code|gemini-cli|qwen-code] [--start-pass 1..5] [--end-pass 1..5] [--lang ar] [--max-retries 2]');
     process.exit(1);
   }
   const engine = opt.engine || 'claude-code';
