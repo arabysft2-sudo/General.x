@@ -1,0 +1,25 @@
+{
+ "source": "procedural",
+ "kind": "wallpaper",
+ "wraps": true,
+ "spec": {
+  "kind": "wallpaper",
+  "pattern": "damask",
+  "count": 5,
+  "colors": [
+   [
+    0.78,
+    0.7,
+    0.6
+   ],
+   [
+    0.55,
+    0.48,
+    0.38
+   ]
+  ],
+  "dirt": 0.4,
+  "scale": 1.0,
+  "seed": 2
+ }
+}

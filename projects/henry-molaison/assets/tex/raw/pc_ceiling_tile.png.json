@@ -1,0 +1,25 @@
+{
+ "source": "procedural",
+ "kind": "tiles",
+ "wraps": true,
+ "spec": {
+  "kind": "tiles",
+  "pattern": "perforated",
+  "count": 4,
+  "colors": [
+   [
+    0.78,
+    0.78,
+    0.76
+   ],
+   [
+    0.56,
+    0.56,
+    0.54
+   ]
+  ],
+  "dirt": 0.3,
+  "scale": 1.0,
+  "seed": 5
+ }
+}

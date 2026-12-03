@@ -1,0 +1,55 @@
+{
+  "tile_size": 2048,
+  "preview_size": 400,
+  "note": "Henry Molaison (ar): free textures drawn in code (no picture service). tile = D covered by one repeat. Decals multiply.",
+  "procedural": {
+    "pc_bedroom_wall": { "kind": "plaster", "colors": [[0.82, 0.76, 0.64], [0.55, 0.5, 0.42]], "dirt": 0.3, "scale": 1.0, "seed": 1 },
+    "pc_home2_wall": { "kind": "wallpaper", "pattern": "damask", "count": 5, "colors": [[0.78, 0.7, 0.6], [0.55, 0.48, 0.38]], "dirt": 0.4, "scale": 1.0, "seed": 2 },
+    "pc_or_wall": { "kind": "panels", "count": 2, "colors": [[0.62, 0.66, 0.68], [0.42, 0.44, 0.46]], "dirt": 0.2, "scale": 1.0, "seed": 3 },
+    "pc_ward_wall": { "kind": "plaster", "colors": [[0.72, 0.76, 0.72], [0.5, 0.54, 0.5]], "dirt": 0.35, "scale": 1.0, "seed": 4 },
+    "pc_ceiling_tile": { "kind": "tiles", "pattern": "perforated", "count": 4, "colors": [[0.78, 0.78, 0.76], [0.56, 0.56, 0.54]], "dirt": 0.3, "scale": 1.0, "seed": 5 },
+    "pc_floor_planks": { "kind": "planks", "count": 6, "colors": [[0.5, 0.4, 0.28], [0.36, 0.26, 0.16]], "dirt": 0.35, "scale": 1.0, "seed": 6 },
+    "pc_rug": { "kind": "carpet", "colors": [[0.55, 0.45, 0.32], [0.4, 0.3, 0.2]], "dirt": 0.4, "scale": 1.0, "seed": 7 },
+    "pc_concrete": { "kind": "concrete", "colors": [[0.55, 0.55, 0.53], [0.4, 0.39, 0.36]], "dirt": 0.45, "scale": 1.0, "seed": 8 },
+    "pc_rust_plate": { "kind": "rust", "colors": [[0.45, 0.47, 0.48], [0.5, 0.27, 0.14]], "dirt": 0.5, "scale": 1.0, "seed": 9 },
+    "mk_stains": { "kind": "stains", "seed": 11 },
+    "mk_grime": { "kind": "grime", "seed": 12 },
+    "mk_scuffs": { "kind": "scuffs", "seed": 13 },
+    "mk_damp": { "kind": "damp", "seed": 14 },
+    "mk_cracks": { "kind": "cracks", "seed": 15 },
+    "mk_splatter": { "kind": "splatter", "seed": 16 }
+  },
+  "bases": {
+    "bedroom_wall": { "raw": "pc_bedroom_wall", "flat": [3, 0.6], "calm": null, "mean": [0.78, 0.72, 0.6], "detail": 0.05, "chroma": 0.7, "tile": [4, 4] },
+    "home2_wall": { "raw": "pc_home2_wall", "flat": [3, 0.6], "calm": null, "mean": [0.72, 0.66, 0.56], "detail": 0.055, "chroma": 0.6, "tile": [3, 3] },
+    "or_wall": { "raw": "pc_or_wall", "flat": [3, 0.6], "calm": null, "mean": [0.58, 0.62, 0.64], "detail": 0.05, "chroma": 0.5, "tile": [4, 4] },
+    "ward_wall": { "raw": "pc_ward_wall", "flat": [3, 0.6], "calm": null, "mean": [0.7, 0.74, 0.7], "detail": 0.05, "chroma": 0.5, "tile": [4, 4] },
+    "ceiling_tile": { "raw": "pc_ceiling_tile", "flat": [3, 0.6], "calm": null, "mean": [0.76, 0.76, 0.74], "detail": 0.05, "chroma": 0.5, "tile": [4, 4] },
+    "floor_planks": { "raw": "pc_floor_planks", "flat": [3, 0.6], "calm": null, "mean": [0.48, 0.38, 0.26], "detail": 0.06, "chroma": 0.6, "tile": [3, 3] },
+    "rug": { "raw": "pc_rug", "flat": [3, 0.6], "calm": null, "mean": [0.52, 0.42, 0.3], "detail": 0.045, "chroma": 0.6, "tile": [2, 2] },
+    "concrete": { "raw": "pc_concrete", "flat": [3, 0.5], "calm": null, "mean": [0.52, 0.52, 0.5], "detail": 0.05, "chroma": 0.5, "tile": [4, 4] },
+    "rust_plate": { "raw": "pc_rust_plate", "flat": [3, 0.6], "calm": null, "mean": [0.42, 0.36, 0.3], "detail": 0.06, "chroma": 0.7, "tile": [4, 4] }
+  },
+  "decals": {
+    "grid": 6, "floor_rgb": 0.22, "zero": 36, "fade": 34,
+    "kinds": {
+      "stain": { "colour": 0.6, "dark": 0.4, "soft": 4 },
+      "grime": { "colour": 0.3, "dark": 0.3, "soft": 6 },
+      "scuff": { "colour": 0.2, "dark": 0.35, "soft": 2 },
+      "damp": { "colour": 0.6, "dark": 0.36, "soft": 4, "streak": true },
+      "crack": { "colour": 0.2, "dark": 0.25, "soft": 1 },
+      "splatter": { "colour": 0.4, "dark": 0.32, "soft": 2 }
+    },
+    "groups": [
+      { "raw": "mk_grime", "first": 0, "kind": "grime", "names": ["grime_a", "grime_b", "grime_c", "grime_d", "grime_e", "grime_f"] },
+      { "raw": "mk_stains", "first": 6, "kind": "stain", "names": ["stain_a", "stain_b", "stain_c", "stain_d", "stain_e", "stain_f"] },
+      { "raw": "mk_scuffs", "first": 12, "kind": "scuff", "names": ["scuff_a", "scuff_b", "scuff_c", "scuff_d", "scuff_e", "scuff_f"] },
+      { "raw": "mk_damp", "first": 18, "kind": "damp", "names": ["damp_a", "damp_b", "damp_c", "damp_d", "damp_e", "damp_f"] },
+      { "raw": "mk_cracks", "first": 24, "kind": "crack", "names": ["crack_a", "crack_b", "crack_c", "crack_d", "crack_e", "crack_f"] },
+      { "raw": "mk_splatter", "first": 30, "kind": "splatter", "names": ["splat_a", "splat_b", "splat_c", "splat_d", "splat_e", "splat_f"] }
+    ],
+    "notes": { "damp": "cells 18-23 have their heavy end at the cell top: keep spin near 0 so they run down" },
+    "preview_base": [0.6, 0.57, 0.5],
+    "preview_name": "decals_on_base.jpg"
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "source": "procedural",
+ "kind": "panels",
+ "wraps": true,
+ "spec": {
+  "kind": "panels",
+  "count": 2,
+  "colors": [
+   [
+    0.62,
+    0.66,
+    0.68
+   ],
+   [
+    0.42,
+    0.44,
+    0.46
+   ]
+  ],
+  "dirt": 0.2,
+  "scale": 1.0,
+  "seed": 3
+ }
+}

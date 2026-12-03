@@ -1,30 +1,29 @@
-# H.M. — Pass 1 Build — HANDOVER
+# lessons/build — Pass 1 (BUILD), Henry Molaison (ar)
 
-## What was built
-- Film `scenes/film.js`: 49.600 s, 144 words, 4 lines (narrator), 1488 frames @ 30 fps.
-  Cast: henry, scoville, nurse (built-in), mother. One place: a 1950s hospital ward
-  (description-object set). Camera: slow push-in only, one shot per line (araby's direction).
-- Cast specs: `scenes/cast/henry.json`, `scoville.json`, `mother.json` (nurse = built-in).
-- BIBLE: `scenes/BIBLE.md`.
-- Alignment: `audio/clean.json` rebuilt from the LOCKED word timestamps (144 words,
-  all matching the locked script via the engine's vtok — verified "ALL MATCH").
-  `audio/clean.wav` restored to the untrimmed 49.600 s voice (align's voice_trim had cut
-  it to 39.77 s and Whisper base garbled the transcription to 120 wrong words).
-  See the align note in the production report.
+## Tried
+- Read audio/clean.json word for word (144 words, 49.6 s) and split into 12 narration lines (who: null) matching the transcript exactly.
+- Wrote scenes/BIBLE.md: 12 line rows (place, beat, action word, story prop) and 4 place rows (real thing, size in D, far end 28 D, 2+ practicals, colour mood, air).
+- Cast: henry (27, slim, short dark hair, blue shirt/jeans, owned colour blue), scoville (neurosurgeon, tall, grey hair, white coat+tie, owned colour amber), family (average, ponytail, owned colour ochre). One JSON spec each in scenes/cast/.
+- scenes/set.js: 4 places 400 D apart ([0,0] home, [400,0] OR, [400,-400] ward, [-400,0] home2), each with floor, back wall at z-28 (far end ~28 D depth), side walls, ceiling, a bright window and a bright lamp (2 visible practicals), and foreground furniture (bed, nightstand, chair). Inline sun + fill lights.
+- scenes/film.js: 22 shots, cuts every 1.5-2.9 s on line starts/actions, low camera, push/orbit/park, Dutch roll, captions 'words'. Every line has a face key at line:N.start-0.15 and one tied body action at line:N.start+0.2; listeners react +2.0 s. No clip/face key within 3 frames of a cut.
 
-## Verified
-- `check` passes: dur 49.6, N 1488, fps 30, 1080x1920, 4 chars, 4 lines, 144 words matched.
-- `sheet` (every 2 s, 25 tiles) reviewed: all 4 characters render, faces/expressions
-  change per line, Arabic captions correct and timed, story beats read.
-- Staging fixes applied and re-verified: Henry stands on the floor (not on the stool);
-  look targets made frontal (faces no longer turn away); shot 4 pulled back so Mother
-  and Henry do not overlap.
+## Saw
+- check_preview passes: film resolves, all 12 lines and all words matched word-for-word, frame 0 renders (henry expressive face, eyes wide/brow up/mouth o).
+- Full-size frames render at every place change (t = 0, 16.77, 23.33, 34.8, 40.45, 46.72) with no runtime error.
+- film_sheet generated (13 tiles, every 4 s).
+- film_check kind=set on 24 sampled frames: median detail about 4%, flat about 96% — set bar NOT met (need median >=28% detail, <=78% flat, <=40% shots under). Expected: this is the Build previz (plain boxes); the Environment overhaul must raise it to the bar.
 
-## Known cosmetic items (not blockers)
-- The red stool sits behind Henry's legs in shots 1-3 (it is a set prop at [0.5, 0];
-  Henry stands at [0.5, 1]). It reads as furniture, not a defect.
-- The ward is a description-object previz set (Pass 3 will replace it with a Blender set).
+## Fixed
+- Two transcript mismatches caught by check_preview: "حتة" vs "حته" (line 3) and "وصحابه" vs "وأصحابه" (line 10); both corrected to match audio/clean.json exactly.
+- Frame 0 opens on henry's expressive face (head ~347 px at 12 D, fov 26), never a back (all |ry| <= 20 deg), feet on the floor.
 
-## HANDOVER
-Pass 1 Build is complete and verified. The film loads, renders, and reads correctly.
-Next: Pass 2 Camera (already done — see lessons/camera.md), then Pass 3 Environment.
+## Still weak
+- Set detail: previz boxes measure ~4% detail / ~96% flat, far below the 28%/78% set bar. Real modelling (bevels, skirting, seams, ceiling grid, decals) belongs to the Environment overhaul.
+- Critic rounds (opening + whole film) not yet run; no blind score yet.
+- Per-shot framing/head px not yet verified on strips (no strip opened yet).
+
+## HANDOVER (build, 2026-12-03)
+AT THE BAR: film resolves and frame 0 is an expressive face; every word of audio/clean.json is in a line as heard; 22 shots cut every 1.5-2.9 s on line starts/actions; 4 places 400 D apart each with far end 28 D and 2 visible practicals (window + lamp). set bar (sampled): median about 4% detail / about 96% flat — Build may not pass it, this is the previz. Critic rounds and blind score: not yet done.
+STILL BELOW THE BAR (worst first): set detail far below bar (environment overhaul job, ~28%+ median detail needed); opening and final critic rounds not yet run (critic job); strips on fast moves not yet opened (review job).
+DO NOT TOUCH: the 12 lines and their word-for-word Arabic text (voice is the app's, never edit audio); the shot cut times and line bindings (acting is tied to them); cast specs and character positions per place (henry [-1,-2] home, [401.5,-2.4] OR, [399,-402] ward, [-399,-2] home2; scoville [399,-1.8] OR, [396,-400] ward; family [1.2,-2.2] home, [401,-402.2] ward, [-401,-2.2] home2).
+NOT CHECKED: film_sheet strips at full frame rate on the place-change cuts; head px per shot against 300-430 px talking / 180-250 px wide; PROP GUARD over every frame (no props yet, trivially clean); set bar measured on full film (only 24 sampled frames so far).

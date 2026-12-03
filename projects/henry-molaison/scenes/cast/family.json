@@ -1,0 +1,18 @@
+{
+  "_doc": "A family member / friend of Henry. Average build, ponytail, warm shirt. Owned colour ochre. Listens and reacts.",
+  "head": {},
+  "face": { "eyeSize": 1.0, "browThick": 1.1 },
+  "hair": { "style": "ponytail", "colour": "dark", "seed": 5 },
+  "hat": { "kind": "none" },
+  "torso": {
+    "body": { "build": "average", "W": 0.78, "H": 0.95 },
+    "outfit": {
+      "trousers": "#4a4a4a",
+      "layers": [
+        { "t": "shirt", "color": "#d4a373", "collar": "round" }
+      ]
+    }
+  },
+  "limbs": { "legLen": 1.15, "armLen": 0.98, "width": 0.056, "handR": 0.058 },
+  "hide": []
+}
