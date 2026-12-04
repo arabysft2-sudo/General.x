@@ -18,7 +18,7 @@ const AT = { sarajevo_street: [0, 0], military_hospital: [400, 0], franz_josef_c
 // ---------- the five places, their sizes and where their light comes from
 const ROOM = {
   sarajevo_street:    { at: AT.sarajevo_street,    back: -4.0, front: 4.0,  w: 10,  h: 5.0, sky: [.42, .36, .28], ground: [.16, .13, .10], fog: ['#3a2f22', .010] },
-  military_hospital:  { at: AT.military_hospital,  back: -4.0, front: 3.5,  w: 9,   h: 4.6, sky: [.10, .14, .16], ground: [.04, .06, .06], fog: ['#101c1a', .016] },
+  military_hospital:  { at: AT.military_hospital,  back: -4.0, front: 3.5,  w: 9,   h: 4.6, sky: [.45, .55, .60], ground: [.35, .38, .36], fog: ['#8fa5a0', .010] },
   franz_josef_corner: { at: AT.franz_josef_corner, back: -4.0, front: 4.0,  w: 9,   h: 5.0, sky: [.40, .34, .26], ground: [.15, .12, .09], fog: ['#362c20', .011] },
   conspirator_room:   { at: AT.conspirator_room,   back: -3.5, front: 3.0,  w: 7,   h: 4.0, sky: [.08, .10, .16], ground: [.05, .04, .04], fog: ['#0c1018', .018] },
   world_map_stage:    { at: AT.world_map_stage,    back: -4.5, front: 4.0,  w: 12,  h: 5.0, sky: [.45, .18, .12], ground: [.10, .06, .05], fog: ['#2a1008', .012] },
@@ -37,10 +37,10 @@ for (const id of Object.keys(ROOM)) {
     L('shop', 'point', p(-2.5, 2.2, -3.8), [1, .85, .6], 1.2, { fall: .12, range: 9, wrap: .3 }),
   ] };
   if (id === 'military_hospital') PLACES.military_hospital = { sky: ROOM.military_hospital.sky, ground: ROOM.military_hospital.ground, fog: ROOM.military_hospital.fog, ao: { floor: 0, h: 1.5, amt: .45 }, lights: [
-    { id: 'win', kind: 'sun', dir: norm([-.4, .5, -.7]), color: [.75, .85, .95], power: .8, wrap: .35 },
+    { id: 'win', kind: 'sun', dir: norm([-.4, .5, -.7]), color: [.75, .85, .95], power: 1.2, wrap: .35 },
     L('desk', 'point', p(1.0, 1.6, 1.7), [1, .69, .36], 2.2, { fall: .16, range: 9, wrap: .12 }),
     L('corr', 'point', p(0, 3.2, -7.0), [.68, .84, .78], 1.25, { fall: .05, range: 16, wrap: .25 }),
-    L('fill', 'point', p(0, 4.0, 2.0), [.35, .42, .48], .35, { fall: .05, range: 18, wrap: .6 }),
+    L('fill', 'point', p(0, 4.0, 2.0), [.35, .42, .48], .8, { fall: .05, range: 18, wrap: .6 }),
   ] };
   if (id === 'franz_josef_corner') PLACES.franz_josef_corner = { sky: ROOM.franz_josef_corner.sky, ground: ROOM.franz_josef_corner.ground, fog: ROOM.franz_josef_corner.fog, ao: { floor: 0, h: 1.2, amt: .4 }, lights: [
     { id: 'sun', kind: 'sun', dir: norm([.3, .5, -.8]), color: [1, .86, .66], power: 1.1, wrap: .3 },

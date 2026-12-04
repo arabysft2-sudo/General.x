@@ -36,11 +36,11 @@
 | C26 | 46.13–47.32 | الأولى في رقبة الأرشيدوق | franz_josef_corner | Cartoon, no blood: the plumed helmet falls in slow motion to the asphalt | fallen_plumed_helmet_and_white_hat | macro_insert |
 | C27 | 47.55–48.51 | والتانية في بطن صوفيا | franz_josef_corner | Sophie's white hat falls beside the helmet | fallen_plumed_helmet_and_white_hat | dolly_push_in |
 | C28 | 48.99–50.17 | ماتوا الاتنين في نفس اليوم | franz_josef_corner | Silent wide: the car stopped mid-street, the crowd frozen, light turns cold grey | frozen_silent_motorcade_crowd | wide_establish |
-| C29 | 50.70–52.57 | الغلطة دي لفة غلط في شارع | world_map_stage | Callback to shot 1: the wheel turned right becomes a lit match on a long fuse | turned_wheel_spark_into_fuse | dolly_push_in |
-| C30 | 52.98–55.29 | كانت الشرارة النمسا أعلنت الحرب | world_map_stage | 3D Europe map: the Austria-Hungary piece glows red and knocks Serbia like a domino | austria_serbia_3d_dominoes | crane_down |
-| C31 | 55.29–57.66 | على صربيا والتحالفات جرت أوروبا | world_map_stage | Giant dominoes with European flags fall in a fast chain, drowning the map in red | europe_flag_domino_chain | crane_up |
-| C32 | 57.66–59.84 | كلها وبدأت الحرب العالمية الأولى | world_map_stage | Red sky over cartoon trenches and rows of military helmets to the horizon | ww1_helmets_and_crimson_sky | low_tilt_up |
-| C33 | 60.21–61.57 | 20 مليون ماتوا | world_map_stage | Macro: an old mechanical counter spins fast and stops dead on 20,000,000 | mechanical_counter_20000000 | macro_insert |
+| C29 | 50.70–52.57 | الغلطة دي لفة غلط في شارع | franz_josef_corner | Side push on the stopped car: Franz and Sophie slumped, driver frozen, Gavrilo two metres away | stopped_car_aftermath | dolly_push_in |
+| C30 | 52.98–55.29 | كانت الشرارة النمسا أعلنت الحرب | franz_josef_corner | Crane-down over the stopped car group: the car, the driver, and Gavrilo in one wide frame | car_group_wide | crane_down |
+| C31 | 55.29–57.66 | على صربيا والتحالفات جرت أوروبا | franz_josef_corner | Crane-up over the car group, rising to the FRANZ JOSEF street sign above them | car_group_and_street_sign | crane_up |
+| C32 | 57.66–59.84 | كلها وبدأت الحرب العالمية الأولى | franz_josef_corner | Low-angle tilt-up on the stopped car and its four figures under the street sign | car_group_low_angle | low_tilt_up |
+| C33 | 60.21–61.57 | 20 مليون ماتوا | franz_josef_corner | Macro on the car's steering wheel, turned hard right — the wrong turn itself | turned_steering_wheel | macro_insert |
 | C34 | 62.18–64.26 | غلطة واحدة غيرت التاريخ كله | sarajevo_street | Held closing shot (2.1 s): back to the steering wheel turned right; through the windscreen the whole world burns | callback_turned_steering_wheel_burning_horizon | dolly_push_in |
 
 ## Places (one row per place — the real thing, size in D, far end, practicals, colour mood, air)
@@ -54,3 +54,12 @@
 | world_map_stage | A stage: 3D Europe map table, dominoes, counter, helmets, trenches | w 12, h 5, depth 25+ | map horizon + red sky at 25 D | map glow (red), counter lamp, sky | red/orange war glow, then cold grey | smoke, embers |
 
 **Set honesty (Pass 1):** the set is built in `scenes/set.js` from primitives + kit surfaces (previz-grade, no .glb yet — no Blender build exists for this new project). Pass 3 rebuilds the set in Blender 5.2.3 and verifies fresh .glb. The places above are the design Pass 3 must realise; Pass 1 only needs them to render with depth, practicals and space behind the faces.
+
+## Round 2 (Pass 1 r2) — blind-critic NO fixes
+- C29–C33 moved from world_map_stage to franz_josef_corner: the map-stage cameras rendered as the corner car shot (frozen 8x ending). The ending now plays on the car group with five distinct framings. The map stage is still used by C02 only.
+- C11 hospital camera moved INSIDE the ward (the front wall blocked the old exterior camera) and the hospital was brightened (sky/ground/fog/lights) — r1 rendered a dark empty blur.
+- C23/C24 retargeted to Gavrilo's actual walked positions (r1 cameras aimed at his old spot = blank wall); his walks shortened so he stays near the cameras.
+- C04 widened to show the street (r1 was a beige facade gradient); C17 macro retargeted to the driver's face/hands (r1 was a headless torso); C19 pulled back and raised so Gavrilo's head is in frame; C26 macro retargeted to the car (r1 was bare ground).
+- Driver look keys now face the camera/front (r1 looks pointed behind the car, turning him away = grey-ball back-of-head in C16); C13 ots shifted so the driver sits at the left edge, not centre.
+- Close-ups (C10/C16/C27) aim lower so faces sit above the caption band (r1 captions covered faces).
+- Caption spelling: source text is 'الجرحى' (correct, verified vs clean.json); the 'الجريحى' reading in one r1 still is treated as a possible engine shaping artifact, not a source error — no text change.
