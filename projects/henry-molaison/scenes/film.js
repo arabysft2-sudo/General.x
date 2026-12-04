@@ -32,6 +32,13 @@ export default {
         { t: 'line:4.start', at: [399, -402], ry: 20 },
         { t: 'line:10.start', at: [-399, -2], ry: 20 },
       ],
+      walk: [
+        { t0: 'line:1.start+0.5', path: [[0.5, -3]], speed: 1.3 },
+        { t0: 'line:2.start+0.5', path: [[-1, -2.5]], speed: 1.3 },
+        { t0: 'line:5.start+0.3', path: [[397.5, -400.5]], speed: 1.3 },
+        { t0: 'line:7.start+0.3', path: [[399, -402]], speed: 1.3 },
+        { t0: 'line:10.start+0.5', path: [[-397.5, -3]], speed: 1.2 },
+      ],
       face: [
         { t: 0, eyes: 'wide', brow: 'up', mouth: 'o' },
         { t: 'line:2.start-0.15', eyes: 'worried', brow: 'knit', mouth: 'tight' },
@@ -67,6 +74,10 @@ export default {
       place: [
         { t: 'line:8.start', at: [396, -400], ry: -10 },
       ],
+      walk: [
+        { t0: 'line:3.start+0.3', path: [[400.5, -2.8]], speed: 2.6 },
+        { t0: 'line:8.start+0.3', path: [[397.5, -401]], speed: 1.3 },
+      ],
       face: [
         { t: 'line:3.start-0.15', eyes: 'stare', brow: 'on', mouth: 'flat' },
         { t: 'line:8.start-0.15', eyes: 'worried', brow: 'knit', mouth: 'tight' },
@@ -87,6 +98,12 @@ export default {
       place: [
         { t: 'line:4.start', at: [401, -402.2], ry: -20 },
         { t: 'line:10.start', at: [-401, -2.2], ry: -20 },
+      ],
+      walk: [
+        { t0: 'line:2.start+0.3', path: [[0.2, -4]], speed: 1.3 },
+        { t0: 'line:6.start+0.3', path: [[399.5, -400.8]], speed: 1.3 },
+        { t0: 'line:6.start+2.3', path: [[401, -402.2]], speed: 2.6 },
+        { t0: 'line:10.start+0.3', path: [[-399.5, -3.8]], speed: 1.2 },
       ],
       face: [
         { t: 'line:2.start-0.15', eyes: 'worried', brow: 'knit', mouth: 'flat' },
