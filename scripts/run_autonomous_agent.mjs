@@ -36,28 +36,37 @@ function parseArgs(argv) {
   return { pos, opt };
 }
 
-function runCmdCapture(cmd, args, cwd = REPO_ROOT) {
+function runCmdCapture(cmd, args, cwd = REPO_ROOT, timeoutMs = 45 * 60 * 1000) {
   console.log(`\n$ ${cmd} ${args.join(' ')}`);
-  const r = spawnSync(cmd, args, { cwd, encoding: 'utf-8', stdio: ['ignore', 'pipe', 'pipe'] });
+  const r = spawnSync(cmd, args, { cwd, encoding: 'utf-8', stdio: ['ignore', 'pipe', 'pipe'], timeout: timeoutMs });
   if (r.stdout) process.stdout.write(r.stdout);
   if (r.stderr) process.stderr.write(r.stderr);
+  if (r.signal === 'SIGTERM' || r.error?.code === 'ETIMEDOUT') {
+    console.error(`[TIMEOUT] Command exceeded ${Math.round(timeoutMs / 60000)}m and was terminated.`);
+  }
   return { ok: r.status === 0, status: r.status ?? 1, out: (r.stdout || '') + '\n' + (r.stderr || '') };
 }
 
-function runCmdLive(cmd, args, cwd = REPO_ROOT) {
+function runCmdLive(cmd, args, cwd = REPO_ROOT, timeoutMs = 45 * 60 * 1000) {
   console.log(`\n$ ${cmd} ${args.join(' ')}`);
-  const r = spawnSync(cmd, args, { cwd, stdio: ['ignore', 'inherit', 'inherit'] });
+  const r = spawnSync(cmd, args, { cwd, stdio: ['ignore', 'inherit', 'inherit'], timeout: timeoutMs });
+  if (r.signal === 'SIGTERM' || r.error?.code === 'ETIMEDOUT') {
+    console.error(`[TIMEOUT] Command exceeded ${Math.round(timeoutMs / 60000)}m and was terminated.`);
+  }
   return { ok: r.status === 0, status: r.status ?? 1, out: '' };
 }
 
-function invokeAgent(engine, promptText, capture = false) {
-  const runner = capture ? runCmdCapture : runCmdLive;
+function invokeAgent(engine, promptText, isCritic = false, model = null) {
+  // Always stream LIVE so GitHub Actions logs never look frozen; cap critic at 18m, builder at 45m
+  const timeoutMs = isCritic ? 18 * 60 * 1000 : 45 * 60 * 1000;
+  const runner = (c, a) => runCmdLive(c, a, REPO_ROOT, timeoutMs);
   if (engine === 'claude-code') return runner('claude', ['-p', promptText, '--dangerously-skip-permissions']);
   if (engine === 'gemini-cli') return runner('gemini', ['-p', promptText, '--yolo']);
   if (engine === 'codex') return runner('codex', ['exec', '--full-auto', promptText]);
   if (engine === 'qwen-code') return runner('qwen', ['-p', promptText, '--yolo']);
   if (engine === 'kilo') return runner('kilo', ['run', '--auto', promptText]);
-  if (engine === 'opencode') return runner('opencode', ['run', '--auto', promptText]);
+  // NAMED CORRECTION (رورو, 2026-12-04, v11.3+Vision): the critic must SEE the frames — Nemotron 3.5 Lightning is text-only (no vision), so the critic runs on a Vision model via --model; builders keep the default model.
+  if (engine === 'opencode') return runner('opencode', model ? ['run', '--model', model, '--auto', promptText] : ['run', '--auto', promptText]);
   throw new Error(`Unsupported agent engine: ${engine} (use kilo | opencode | codex | claude-code | gemini-cli | qwen-code)`);
 }
 
@@ -291,7 +300,7 @@ function renderPassSnapshots(passNum, projRel, lang) {
   runCmdLive('node', ['host/cli.mjs', 'frames', projRel, '--times', times, '--scale', '1', '--batch', `pass${passNum}`, '--lang', lang]);
 }
 
-function runFreshCriticRound(passNum, roundNum, projRel, criticEngine, lastReport) {
+function runFreshCriticRound(passNum, roundNum, projRel, criticEngine, lastReport, criticModel = null) {
   const py = process.env.CZ_PYTHON || (fs.existsSync(path.join(REPO_ROOT, '.venv/bin/python3')) ? path.join(REPO_ROOT, '.venv/bin/python3') : 'python3');
   const mix = runCmdCapture(py, [
     path.join(REPO_ROOT, 'scripts/blind_mix.py'),
@@ -311,7 +320,7 @@ function runFreshCriticRound(passNum, roundNum, projRel, criticEngine, lastRepor
 
   const criticPrompt = buildCriticPrompt(passNum, roundNum, projRel, criticDirRel, reportFileRel, blindMode, lastReport);
   console.log(`\n>>> [FRESH BLIND CRITIC — Pass ${passNum}/5 Round ${roundNum} | Engine: ${criticEngine} | blind_mode=${blindMode}]`);
-  const res = invokeAgent(criticEngine, criticPrompt, true);
+  const res = invokeAgent(criticEngine, criticPrompt, true, criticModel);
 
   let reportText = fs.existsSync(reportAbs) ? fs.readFileSync(reportAbs, 'utf-8') : (res.out || '');
   if (!fs.existsSync(reportAbs) && reportText.trim()) {
@@ -327,18 +336,20 @@ async function main() {
   const { pos, opt } = parseArgs(process.argv.slice(2));
   const projRel = pos[0];
   if (!projRel) {
-    console.error('Usage: node scripts/run_autonomous_agent.mjs <project_dir> [--engine kilo,opencode,codex] [--critic-engine <eng>] [--start-pass 1..5] [--end-pass 1..5] [--lang ar] [--max-retries 3] [--skip-critic] [--commit-per-pass]');
+    console.error('Usage: node scripts/run_autonomous_agent.mjs <project_dir> [--engine kilo,opencode,codex] [--critic-engine <eng>] [--critic-model <provider/model>] [--start-pass 1..5] [--end-pass 1..5] [--lang ar] [--max-retries 3] [--skip-critic] [--commit-per-pass]');
     process.exit(1);
   }
   const engines = String(opt.engine || 'kilo,opencode,codex').split(',').map((s) => s.trim()).filter(Boolean);
   const criticEngine = opt['critic-engine'] || engines[0];
+  // NAMED CORRECTION (رورو, 2026-12-04, v11.3+Vision): Nemotron 3.5 Lightning is text-only — the blind critic cannot see frames on it. Default critic model is Llama 3.2 11B Vision (NVIDIA free tier); override with --critic-model.
+  const criticModel = opt['critic-model'] || 'nvidia/meta/llama-3.2-11b-vision-instruct';
   const startPass = Math.max(0, Math.min(5, Number(opt['start-pass'] ?? 0)));
   const endPass = Math.max(startPass, Math.min(5, Number(opt['end-pass'] ?? 5)));
   const lang = opt.lang || 'ar';
   const maxRetries = Math.max(1, Number(opt['max-retries'] || 3));
   const skipCritic = Boolean(opt['skip-critic']);
 
-  console.log(`=== General.x Autonomous Producer v11 (Empirical 254-Shot RicksClips DNA) | project=${projRel} | builders=${engines.join(' -> ')} | critic=${skipCritic ? 'OFF' : criticEngine} | passes=${startPass}..${endPass} | lang=${lang} ===`);
+  console.log(`=== General.x Autonomous Producer v11 (Empirical 254-Shot RicksClips DNA) | project=${projRel} | builders=${engines.join(' -> ')} | critic=${skipCritic ? 'OFF' : criticEngine} (${criticModel}) | passes=${startPass}..${endPass} | lang=${lang} ===`);
 
   for (let p = startPass; p <= endPass; p++) {
     if (p === 0) {
@@ -378,7 +389,7 @@ async function main() {
         let criticVerdict = 'SKIPPED';
         let criticReportFile = null;
         if (!skipCritic && p !== 0) {
-          const cr = runFreshCriticRound(p, roundNum, projRel, criticEngine, lastCriticReport);
+          const cr = runFreshCriticRound(p, roundNum, projRel, criticEngine, lastCriticReport, criticModel);
           lastCriticReport = cr.report;
           criticReportFile = cr.reportFile;
           criticVerdict = cr.verdict;

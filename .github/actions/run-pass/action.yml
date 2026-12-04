@@ -116,6 +116,7 @@ runs:
         git config user.email "agent@general-x.local"
         node scripts/run_autonomous_agent.mjs "${{ inputs.project }}" \
           --engine "${{ inputs.agent_engine }}" \
+          --critic-model "nvidia/meta/llama-3.2-11b-vision-instruct" \
           --start-pass "${{ inputs.pass_num }}" \
           --end-pass "${{ inputs.pass_num }}" \
           --lang "${{ inputs.lang }}" \
