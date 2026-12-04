@@ -82,7 +82,7 @@ jobs:
           if [ "$TO" -gt "$TOTAL" ]; then TO=$TOTAL; fi
           PAD=$(printf "%02d" ${{ matrix.chunk }})
           CAP_FLAG=""
-          if [ "${{ inputs.captions }}" != "true" ]; then CAP_FLAG="--no-captions"; fi
+          if [ "${{ inputs.captions }}" = "false" ]; then CAP_FLAG="--no-captions"; fi
           if [ "$FROM" -lt "$TO" ]; then
             node host/cli.mjs export "${{ inputs.project }}" \
               --out "chunk_${PAD}.mp4" \
@@ -110,7 +110,7 @@ jobs:
           merge-multiple: true
       - name: Stitch 20 chunks + mux audio
         run: |
-          ls -1 chunks/chunk_*.mp4 | sort -V | awk '{print "file '" $0 "'"}' > concat.txt
+          ls -1 chunks/chunk_*.mp4 | sort -V | awk '{print "file \x27" $0 "\x27"}' > concat.txt
           AUDIO="${{ inputs.project }}/audio/mix.wav"
           if [ ! -f "$AUDIO" ]; then AUDIO="${{ inputs.project }}/audio/clean.wav"; fi
           if [ -f "$AUDIO" ]; then
