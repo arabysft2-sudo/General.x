@@ -78,6 +78,7 @@ jobs:
           qwen_base_url: ${{ secrets.QWEN_BASE_URL }}
           kilo_api_key: ${{ secrets.KILO_API_KEY }}
           sandbase_api_key: ${{ secrets.SANDBASE_API_KEY }}
+          nvidia_api_key: ${{ secrets.NVIDIA_API_KEY }}
 
   pass_1_build:
     needs: [pass_0_clause_director]
@@ -100,6 +101,7 @@ jobs:
           qwen_base_url: ${{ secrets.QWEN_BASE_URL }}
           kilo_api_key: ${{ secrets.KILO_API_KEY }}
           sandbase_api_key: ${{ secrets.SANDBASE_API_KEY }}
+          nvidia_api_key: ${{ secrets.NVIDIA_API_KEY }}
 
   pass_2_camera:
     needs: [pass_1_build]
@@ -122,6 +124,7 @@ jobs:
           qwen_base_url: ${{ secrets.QWEN_BASE_URL }}
           kilo_api_key: ${{ secrets.KILO_API_KEY }}
           sandbase_api_key: ${{ secrets.SANDBASE_API_KEY }}
+          nvidia_api_key: ${{ secrets.NVIDIA_API_KEY }}
 
   pass_3_blender_env:
     needs: [pass_2_camera]
@@ -144,6 +147,7 @@ jobs:
           qwen_base_url: ${{ secrets.QWEN_BASE_URL }}
           kilo_api_key: ${{ secrets.KILO_API_KEY }}
           sandbase_api_key: ${{ secrets.SANDBASE_API_KEY }}
+          nvidia_api_key: ${{ secrets.NVIDIA_API_KEY }}
 
   pass_4_post:
     needs: [pass_3_blender_env]
@@ -166,6 +170,7 @@ jobs:
           qwen_base_url: ${{ secrets.QWEN_BASE_URL }}
           kilo_api_key: ${{ secrets.KILO_API_KEY }}
           sandbase_api_key: ${{ secrets.SANDBASE_API_KEY }}
+          nvidia_api_key: ${{ secrets.NVIDIA_API_KEY }}
 
   pass_5_shading:
     needs: [pass_4_post]
@@ -188,6 +193,7 @@ jobs:
           qwen_base_url: ${{ secrets.QWEN_BASE_URL }}
           kilo_api_key: ${{ secrets.KILO_API_KEY }}
           sandbase_api_key: ${{ secrets.SANDBASE_API_KEY }}
+          nvidia_api_key: ${{ secrets.NVIDIA_API_KEY }}
 
   trigger_matrix_render:
     needs: [pass_5_shading]
