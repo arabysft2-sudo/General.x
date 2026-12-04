@@ -1,0 +1,287 @@
+{
+  "total_duration_s": 49.21,
+  "total_words": 144,
+  "clause_count": 28,
+  "clauses": [
+    {
+      "id": "C01",
+      "t0": 0.0,
+      "t1": 1.94,
+      "dur": 1.94,
+      "word_start_idx": 0,
+      "word_end_idx": 5,
+      "word_count": 6,
+      "text": "مخك بيمثل 2% بس من وزن"
+    },
+    {
+      "id": "C02",
+      "t0": 1.94,
+      "t1": 3.75,
+      "dur": 1.81,
+      "word_start_idx": 6,
+      "word_end_idx": 11,
+      "word_count": 6,
+      "text": "جسمك بس هو اللي شايل كل"
+    },
+    {
+      "id": "C03",
+      "t0": 3.75,
+      "t1": 6.08,
+      "dur": 2.33,
+      "word_start_idx": 12,
+      "word_end_idx": 16,
+      "word_count": 5,
+      "text": "ذكريات حياتك وبيستهلك 20% من"
+    },
+    {
+      "id": "C04",
+      "t0": 6.08,
+      "t1": 8.04,
+      "dur": 1.96,
+      "word_start_idx": 17,
+      "word_end_idx": 22,
+      "word_count": 6,
+      "text": "طاقة جسمك كل ده بـ 20"
+    },
+    {
+      "id": "C05",
+      "t0": 8.04,
+      "t1": 9.23,
+      "dur": 1.19,
+      "word_start_idx": 23,
+      "word_end_idx": 28,
+      "word_count": 6,
+      "text": "وات بس يعني أقل من أي"
+    },
+    {
+      "id": "C06",
+      "t0": 9.23,
+      "t1": 11.43,
+      "dur": 2.2,
+      "word_start_idx": 29,
+      "word_end_idx": 34,
+      "word_count": 6,
+      "text": "لمبة عندك في البيت سنة 53"
+    },
+    {
+      "id": "C07",
+      "t0": 11.68,
+      "t1": 13.15,
+      "dur": 1.47,
+      "word_start_idx": 35,
+      "word_end_idx": 39,
+      "word_count": 5,
+      "text": "شاب أمريكي اسمه هنري مولايسون"
+    },
+    {
+      "id": "C08",
+      "t0": 13.38,
+      "t1": 14.3,
+      "dur": 0.92,
+      "word_start_idx": 40,
+      "word_end_idx": 42,
+      "word_count": 3,
+      "text": "عنده 27 سنة"
+    },
+    {
+      "id": "C09",
+      "t0": 14.69,
+      "t1": 16.0,
+      "dur": 1.31,
+      "word_start_idx": 43,
+      "word_end_idx": 48,
+      "word_count": 6,
+      "text": "كان بيعاني من صرع شديد ملوش"
+    },
+    {
+      "id": "C10",
+      "t0": 16.0,
+      "t1": 17.81,
+      "dur": 1.81,
+      "word_start_idx": 49,
+      "word_end_idx": 52,
+      "word_count": 4,
+      "text": "علاج الدكتور ويليام سكوفيل"
+    },
+    {
+      "id": "C11",
+      "t0": 18.03,
+      "t1": 19.26,
+      "dur": 1.23,
+      "word_start_idx": 53,
+      "word_end_idx": 57,
+      "word_count": 5,
+      "text": "جراح مخ في مستشفى هارتفورد"
+    },
+    {
+      "id": "C12",
+      "t0": 19.68,
+      "t1": 21.25,
+      "dur": 1.57,
+      "word_start_idx": 58,
+      "word_end_idx": 62,
+      "word_count": 5,
+      "text": "قرر يشيل الجزء المسبب للصرع"
+    },
+    {
+      "id": "C13",
+      "t0": 21.71,
+      "t1": 22.79,
+      "dur": 1.08,
+      "word_start_idx": 63,
+      "word_end_idx": 66,
+      "word_count": 4,
+      "text": "حتة صغيرة اسمها الحصين"
+    },
+    {
+      "id": "C14",
+      "t0": 23.33,
+      "t1": 24.88,
+      "dur": 1.55,
+      "word_start_idx": 67,
+      "word_end_idx": 70,
+      "word_count": 4,
+      "text": "العملية نجحت والصرع راح"
+    },
+    {
+      "id": "C15",
+      "t0": 25.25,
+      "t1": 26.17,
+      "dur": 0.92,
+      "word_start_idx": 71,
+      "word_end_idx": 73,
+      "word_count": 3,
+      "text": "بس حصلت الكارثة"
+    },
+    {
+      "id": "C16",
+      "t0": 26.64,
+      "t1": 28.28,
+      "dur": 1.64,
+      "word_start_idx": 74,
+      "word_end_idx": 79,
+      "word_count": 6,
+      "text": "هنري فقد قدرته على تكوين أي"
+    },
+    {
+      "id": "C17",
+      "t0": 28.28,
+      "t1": 30.01,
+      "dur": 1.73,
+      "word_start_idx": 80,
+      "word_end_idx": 84,
+      "word_count": 5,
+      "text": "ذكرى جديدة يتكلم معاك عادي"
+    },
+    {
+      "id": "C18",
+      "t0": 30.22,
+      "t1": 31.69,
+      "dur": 1.47,
+      "word_start_idx": 85,
+      "word_end_idx": 90,
+      "word_count": 6,
+      "text": "وبعد دقايق ينسى إنك كنت واقف"
+    },
+    {
+      "id": "C19",
+      "t0": 31.69,
+      "t1": 33.45,
+      "dur": 1.76,
+      "word_start_idx": 91,
+      "word_end_idx": 96,
+      "word_count": 6,
+      "text": "قدامه بيصحى كل يوم كأنه أول"
+    },
+    {
+      "id": "C20",
+      "t0": 33.45,
+      "t1": 35.45,
+      "dur": 2.0,
+      "word_start_idx": 97,
+      "word_end_idx": 101,
+      "word_count": 5,
+      "text": "يوم في حياته ساعتها محدش"
+    },
+    {
+      "id": "C21",
+      "t0": 35.45,
+      "t1": 36.6,
+      "dur": 1.15,
+      "word_start_idx": 102,
+      "word_end_idx": 107,
+      "word_count": 6,
+      "text": "كان يعرف إن الحصين ده هو"
+    },
+    {
+      "id": "C22",
+      "t0": 36.6,
+      "t1": 38.41,
+      "dur": 1.81,
+      "word_start_idx": 108,
+      "word_end_idx": 112,
+      "word_count": 5,
+      "text": "مخزن الذاكرة الدكاترة دخلوا في"
+    },
+    {
+      "id": "C23",
+      "t0": 38.41,
+      "t1": 39.97,
+      "dur": 1.56,
+      "word_start_idx": 113,
+      "word_end_idx": 117,
+      "word_count": 5,
+      "text": "منطقة مكنوش فاهمين وظيفتها أصلاً"
+    },
+    {
+      "id": "C24",
+      "t0": 40.45,
+      "t1": 42.09,
+      "dur": 1.64,
+      "word_start_idx": 118,
+      "word_end_idx": 122,
+      "word_count": 5,
+      "text": "هنري فضل عايش 55 سنة"
+    },
+    {
+      "id": "C25",
+      "t0": 42.5,
+      "t1": 44.42,
+      "dur": 1.92,
+      "word_start_idx": 123,
+      "word_end_idx": 128,
+      "word_count": 6,
+      "text": "بيشوف أهله وصحابه كأنهم غرباء لأول"
+    },
+    {
+      "id": "C26",
+      "t0": 44.42,
+      "t1": 46.26,
+      "dur": 1.84,
+      "word_start_idx": 129,
+      "word_end_idx": 134,
+      "word_count": 6,
+      "text": "مرة لحد ما مات سنة 2008"
+    },
+    {
+      "id": "C27",
+      "t0": 46.72,
+      "t1": 48.28,
+      "dur": 1.56,
+      "word_start_idx": 135,
+      "word_end_idx": 140,
+      "word_count": 6,
+      "text": "ومن حالته دي العالم كله فهم"
+    },
+    {
+      "id": "C28",
+      "t0": 48.28,
+      "t1": 49.21,
+      "dur": 0.93,
+      "word_start_idx": 141,
+      "word_end_idx": 143,
+      "word_count": 3,
+      "text": "الذاكرة بتشتغل إزاي"
+    }
+  ]
+}

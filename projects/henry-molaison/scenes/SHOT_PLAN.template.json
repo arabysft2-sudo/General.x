@@ -1,0 +1,426 @@
+{
+  "project": "henry-molaison",
+  "camera_style": "Cinematic Clause-to-Scene (Vertical Crane + Macro Inserts + Push-Ins)",
+  "clauses": [
+    {
+      "id": "C01",
+      "t0": 0.0,
+      "t1": 1.94,
+      "spoken_text": "مخك بيمثل 2% بس من وزن",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C02",
+      "t0": 1.94,
+      "t1": 3.75,
+      "spoken_text": "جسمك بس هو اللي شايل كل",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C03",
+      "t0": 3.75,
+      "t1": 6.08,
+      "spoken_text": "ذكريات حياتك وبيستهلك 20% من",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C04",
+      "t0": 6.08,
+      "t1": 8.04,
+      "spoken_text": "طاقة جسمك كل ده بـ 20",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C05",
+      "t0": 8.04,
+      "t1": 9.23,
+      "spoken_text": "وات بس يعني أقل من أي",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C06",
+      "t0": 9.23,
+      "t1": 11.43,
+      "spoken_text": "لمبة عندك في البيت سنة 53",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C07",
+      "t0": 11.68,
+      "t1": 13.15,
+      "spoken_text": "شاب أمريكي اسمه هنري مولايسون",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C08",
+      "t0": 13.38,
+      "t1": 14.3,
+      "spoken_text": "عنده 27 سنة",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C09",
+      "t0": 14.69,
+      "t1": 16.0,
+      "spoken_text": "كان بيعاني من صرع شديد ملوش",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C10",
+      "t0": 16.0,
+      "t1": 17.81,
+      "spoken_text": "علاج الدكتور ويليام سكوفيل",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C11",
+      "t0": 18.03,
+      "t1": 19.26,
+      "spoken_text": "جراح مخ في مستشفى هارتفورد",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C12",
+      "t0": 19.68,
+      "t1": 21.25,
+      "spoken_text": "قرر يشيل الجزء المسبب للصرع",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C13",
+      "t0": 21.71,
+      "t1": 22.79,
+      "spoken_text": "حتة صغيرة اسمها الحصين",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C14",
+      "t0": 23.33,
+      "t1": 24.88,
+      "spoken_text": "العملية نجحت والصرع راح",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C15",
+      "t0": 25.25,
+      "t1": 26.17,
+      "spoken_text": "بس حصلت الكارثة",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C16",
+      "t0": 26.64,
+      "t1": 28.28,
+      "spoken_text": "هنري فقد قدرته على تكوين أي",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C17",
+      "t0": 28.28,
+      "t1": 30.01,
+      "spoken_text": "ذكرى جديدة يتكلم معاك عادي",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C18",
+      "t0": 30.22,
+      "t1": 31.69,
+      "spoken_text": "وبعد دقايق ينسى إنك كنت واقف",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C19",
+      "t0": 31.69,
+      "t1": 33.45,
+      "spoken_text": "قدامه بيصحى كل يوم كأنه أول",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C20",
+      "t0": 33.45,
+      "t1": 35.45,
+      "spoken_text": "يوم في حياته ساعتها محدش",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C21",
+      "t0": 35.45,
+      "t1": 36.6,
+      "spoken_text": "كان يعرف إن الحصين ده هو",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C22",
+      "t0": 36.6,
+      "t1": 38.41,
+      "spoken_text": "مخزن الذاكرة الدكاترة دخلوا في",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C23",
+      "t0": 38.41,
+      "t1": 39.97,
+      "spoken_text": "منطقة مكنوش فاهمين وظيفتها أصلاً",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C24",
+      "t0": 40.45,
+      "t1": 42.09,
+      "spoken_text": "هنري فضل عايش 55 سنة",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C25",
+      "t0": 42.5,
+      "t1": 44.42,
+      "spoken_text": "بيشوف أهله وصحابه كأنهم غرباء لأول",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C26",
+      "t0": 44.42,
+      "t1": 46.26,
+      "spoken_text": "مرة لحد ما مات سنة 2008",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C27",
+      "t0": 46.72,
+      "t1": 48.28,
+      "spoken_text": "ومن حالته دي العالم كله فهم",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C28",
+      "t0": 48.28,
+      "t1": 49.21,
+      "spoken_text": "الذاكرة بتشتغل إزاي",
+      "literal_visual": "<DESCRIBE EXACT VISUAL ILLUSTRATING THIS SPOKEN CLAUSE>",
+      "place": "<LOCATION_ID>",
+      "hero_prop_or_subject": "<SPECIFIC_3D_PROP_OR_CHARACTER_ACTION>",
+      "walk_or_action": "<CHARACTER_WALK_PATH_OR_PHYSICAL_GESTURE_ON_THIS_SENTENCE>",
+      "camera_move": "<wide_establish|dolly_push_in|ots|macro_insert|crane_down|ecu_face|ground_track|low_tilt_up|crane_up|orbit_reveal>",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    }
+  ]
+}

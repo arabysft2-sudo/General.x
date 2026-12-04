@@ -1,0 +1,426 @@
+{
+  "project": "henry-molaison",
+  "camera_style": "Cinematic Clause-to-Scene (Vertical Crane + Macro Inserts + Push-Ins)",
+  "clauses": [
+    {
+      "id": "C01",
+      "t0": 0.0,
+      "t1": 1.94,
+      "spoken_text": "مخك بيمثل 2% بس من وزن",
+      "literal_visual": "A floating brain model with a bright 2% marker overlay, next to a traditional scale where the brain sits on one side and a small weight on the other, illustrating your brain represents 2% but from weight. Soft ambient lighting, depth-of-field focus on the 2% marker.",
+      "place": "lab_study",
+      "hero_prop_or_subject": "floating_brain_model with 2% marker",
+      "walk_or_action": "thoughtful_scratch_head_gesture",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C02",
+      "t0": 1.94,
+      "t1": 3.75,
+      "spoken_text": "جسمك بس هو اللي شايل كل",
+      "literal_visual": "A character standing under a heavy stack of floating books and symbols, their back curved carrying the burden, illustrating your body but it carries everything. The character looks strained but determined, with a warm golden light on them.",
+      "place": "workshop",
+      "hero_prop_or_subject": "character_carrying_burden",
+      "walk_or_action": "heavy_shoulder_shuffle",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C03",
+      "t0": 3.75,
+      "t1": 6.08,
+      "spoken_text": "ذكريات حياتك وبيستهلك 20% من",
+      "literal_visual": "Memory bubbles floating upward being drawn into a large transparent container labeled 20% at the top, illustrating your memories consume 20% of. The bubbles pop gently as they enter, with subtle glow effects.",
+      "place": "memory_vault",
+      "hero_prop_or_subject": "memory_bubbles_20_percent_container",
+      "walk_or_action": "memory_reach_gesture",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C04",
+      "t0": 6.08,
+      "t1": 8.04,
+      "spoken_text": "طاقة جسمك كل ده بـ 20",
+      "literal_visual": "A human body diagram with an energy meter gauge at exactly 20%, the meter glowing amber. Around the body, subtle power-flow lines radiate outward, illustrating all this body energy at 20. The 20% number is bold and centered.",
+      "place": "energy_diagram",
+      "hero_prop_or_subject": "energy_meter_at_20_percent",
+      "walk_or_action": "energy_exhalation",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C05",
+      "t0": 8.04,
+      "t1": 9.23,
+      "spoken_text": "وات بس يعني أقل من أي",
+      "literal_visual": "A balance scale tipped sharply, one side labeled less and the other side empty, with the text less than any floating above, illustrating and but means less than any. The scale chains rattle gently in a dark room.",
+      "place": "comparison_scale",
+      "hero_prop_or_subject": "balance_scale_less_than_any",
+      "walk_or_action": "scale_tipping_gesture",
+      "camera_move": "ots",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C06",
+      "t0": 9.23,
+      "t1": 11.43,
+      "spoken_text": "لمبة عندك في البيت سنة 53",
+      "literal_visual": "A vintage 1950s light bulb screwed into a socket in a cozy 1950s kitchen, the filament warmly glowing. The year 53 etched subtly on the bulb base, illustrating you have a light bulb at home year 53. Dust motes dance in the beam.",
+      "place": "1950s_kitchen",
+      "hero_prop_or_subject": "vintage_light_bulb_1953",
+      "walk_or_action": "kitchen_movement",
+      "camera_move": "low_tilt_up",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C07",
+      "t0": 11.68,
+      "t1": 13.15,
+      "spoken_text": "شاب أمريكي اسمه هنري مولايسون",
+      "literal_visual": "A young Henry Molaison standing center-frame, wearing a 1950s-style shirt, with a subtle Henry name tag floating above his chest. He smiles gently, illustrating young American named Henry Molaison. A soft blue filter gives an American documentary feel.",
+      "place": "introduction_room",
+      "hero_prop_or_subject": "henry_character_introduction",
+      "walk_or_action": "introductory_nod",
+      "camera_move": "crane_up",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C08",
+      "t0": 13.38,
+      "t1": 14.3,
+      "spoken_text": "عنده 27 سنة",
+      "literal_visual": "The number 27 glowing in bold gold, floating in a minimal space, with small year icons rotating around it. Illustrating he has 27 years. The number pulses gently.",
+      "place": "age_display",
+      "hero_prop_or_subject": "number_27",
+      "walk_or_action": "age_proud_stand",
+      "camera_move": "ecu_face",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C09",
+      "t0": 14.69,
+      "t1": 16.0,
+      "spoken_text": "كان بيعاني من صرع شديد ملوش",
+      "literal_visual": "A neural storm visualization - bright lightning-like bursts in a dark brain outline, labeled severe epilepsy. The word severe flashes red. The chaos illustrates he was suffering from severe epilepsy, with a no slash through the middle.",
+      "place": "medical_room",
+      "hero_prop_or_subject": "seizure_neural_storm",
+      "walk_or_action": "seizure_patient_collapse_gesture",
+      "camera_move": "ground_track",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C10",
+      "t0": 16.0,
+      "t1": 17.81,
+      "spoken_text": "علاج الدكتور ويليام سكوفيل",
+      "literal_visual": "Dr. William Scoville in a white lab coat, holding a brain diagram, standing outside a hospital building. His name is on a subtle badge. Illustrating treatment by Dr. William Scoville, with medical bag at his side and a gentle dolly-like perspective.",
+      "place": "doctor_office",
+      "hero_prop_or_subject": "doctor_scoville_with_brain_diagram",
+      "walk_or_action": "doctor_entry_nod",
+      "camera_move": "orbit_reveal",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C11",
+      "t0": 18.03,
+      "t1": 19.26,
+      "spoken_text": "جراح مخ في مستشفى هارتفورد",
+      "literal_visual": "An operating room scene: surgical team in scrubs, brain on a sterile table under operating lights, and a sign reading Hartford Hospital in the background. The camera pushes in gently to the surgical area, illustrating brain surgery in Hartford Hospital.",
+      "place": "operating_room",
+      "hero_prop_or_subject": "surgical_brain_procedure",
+      "walk_or_action": "surgical_team_movement",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C12",
+      "t0": 19.68,
+      "t1": 21.25,
+      "spoken_text": "قرر يشيل الجزء المسبب للصرع",
+      "literal_visual": "A surgeon's forceps extracting a small, damaged section of brain tissue labeled epilepsy focus from a larger brain model. Fresh neural fluid drips from the extracted piece, illustrating decided to remove the cause of epilepsy. The rest of the brain remains intact.",
+      "place": "operating_room",
+      "hero_prop_or_subject": "forceps_removing_epilepsy_focus",
+      "walk_or_action": "surgeon_removing_focus",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C13",
+      "t0": 21.71,
+      "t1": 22.79,
+      "spoken_text": "حتة صغيرة اسمها الحصين",
+      "literal_visual": "An isolated, glowing hippocampus model on a dark pedestal, with subtle neural-network connections pulsing around it. A small plaque reads hippocampus in elegant script, illustrating a small piece called hippocampus. Soft cinematic lighting from above.",
+      "place": "brain_anatomy",
+      "hero_prop_or_subject": "hippocampus_model",
+      "walk_or_action": "hippocampus_inspection_gesture",
+      "camera_move": "low_tilt_up",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C14",
+      "t0": 23.33,
+      "t1": 24.88,
+      "spoken_text": "العملية نجحت والصرع راح",
+      "literal_visual": "A large green checkmark hovers over a healed brain model, with epilepsy seizure symbols fading/dissolving into golden dust. The word gone appears in clear text, illustrating operation successful epilepsy gone. The brain emits a soft pulse.",
+      "place": "recovery_room",
+      "hero_prop_or_subject": "success_checkmark_brain",
+      "walk_or_action": "recovery_happy_gesture",
+      "camera_move": "crane_up",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C15",
+      "t0": 25.25,
+      "t1": 26.17,
+      "spoken_text": "بس حصلت الكارثة",
+      "literal_visual": "An explosion or destructive shockwave striking a brain model, shattering it into fragments with a dark crack across, illustrating but tragedy happened. Debris falls slowly, and a single ember glows in the darkness. High contrast, dramatic composition.",
+      "place": "destroyed_lab",
+      "hero_prop_or_subject": "tragedy_explosion",
+      "walk_or_action": "startled_jump",
+      "camera_move": "ots",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C16",
+      "t0": 26.64,
+      "t1": 28.28,
+      "spoken_text": "هنري فقد قدرته على تكوين أي",
+      "literal_visual": "Henry's profile silhouette with a broken memory formation pathway - neural connections are grayed out and disconnected, with any crossed out in red over his mind. Illustrating Henry lost ability to form any memories. The camera focuses on the disconnected synapses.",
+      "place": "henry_mind",
+      "hero_prop_or_subject": "lost_memory_ability",
+      "walk_or_action": "memory_formation_stalled_gesture",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C17",
+      "t0": 28.28,
+      "t1": 30.01,
+      "spoken_text": "ذكرى جديدة يتكلم معاك عادي",
+      "literal_visual": "A new memory token (glowing amber) appearing in front of Henry, who is engaged in natural conversation, illustrating new memory talks to you normally. The token floats at chest height, and Henry's expression is neutral/friendly. A subtle everyday room background.",
+      "place": "memory_interaction",
+      "hero_prop_or_subject": "new_memory_token",
+      "walk_or_action": "conversation_gesture",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C18",
+      "t0": 30.22,
+      "t1": 31.69,
+      "spoken_text": "وبعد دقايق ينسى إنك كنت واقف",
+      "literal_visual": "A character standing tall, then gradually the standing image fades into a ghostly silhouette that vanishes, illustrating and after minutes you forget you were standing. The transition is smooth, with a subtle whoosh sound effect metaphorically shown via fading dust.",
+      "place": "standing_room",
+      "hero_prop_or_subject": "standing_then_forgetting",
+      "walk_or_action": "standing_to_forgetful_slump",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C19",
+      "t0": 31.69,
+      "t1": 33.45,
+      "spoken_text": "قدامه بيصحى كل يوم كأنه أول",
+      "literal_visual": "A pair of feet rising from bed each day with a small 1st day marker floating above, illustrating his feet wake up every day like first. The feet are shown in a warm morning light, with a gentle stretch motion. One foot has a small first tag.",
+      "place": "bedroom_morning",
+      "hero_prop_or_subject": "daily_feet_waking",
+      "walk_or_action": "feet_stretching_morning_ritual",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C20",
+      "t0": 33.45,
+      "t1": 35.45,
+      "spoken_text": "يوم في حياته ساعتها محدش",
+      "literal_visual": "A close-up of a classic wall clock showing a symbolic time, with a solitary figure walking slowly past it in a long hallway. The caption a day in his life, nobody appears. Illustrating a day in his life, nobody. The clock hands move subtly.",
+      "place": "daily_routine",
+      "hero_prop_or_subject": "clock_with_time solitary_figure",
+      "walk_or_action": "solitary_walk",
+      "camera_move": "orbit_reveal",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C21",
+      "t0": 35.45,
+      "t1": 36.6,
+      "spoken_text": "كان knows إن الحصين ده هو",
+      "literal_visual": "An aha moment: Henry's face lights up with recognition as a giant hippocampus model rises from the floor, illuminated by a spotlight. The thought bubble this is it appears, illustrating he knew this hippocampus is it. The room reacts to the revelation.",
+      "place": "memory_revelation",
+      "hero_prop_or_subject": "hippocampus_recognition",
+      "walk_or_action": "recognition_nod",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C22",
+      "t0": 36.6,
+      "t1": 38.41,
+      "spoken_text": "مخزن الذاكرة الدكاترة دخلوا في",
+      "literal_visual": "A long corridor of memory shelves filled with labeled boxes, with doctors walking in from the far end carrying clipboards. The corridor extends infinitely, illustrating memory storage doctors entered in. The shelves have tiny tags memory 1, memory 2, etc.",
+      "place": "memory_archive",
+      "hero_prop_or_subject": "doctors_entering_memory_archive",
+      "walk_or_action": "archive_entry_walk",
+      "camera_move": "ground_track",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C23",
+      "t0": 38.41,
+      "t1": 39.97,
+      "spoken_text": "منطقة مكنوش فاهمين وظيفتها أصلاً",
+      "literal_visual": "A mysterious dark room filled with question marks floating in the air, strange symbols on the walls, and a sign that reads function unknown originally. The space is intriguing and undefined, illustrating area nobody understands its function originally. A single spotlight illuminates the center.",
+      "place": "unknown_function_area",
+      "hero_prop_or_subject": "question_marks_area",
+      "walk_or_action": "puzzled_walk",
+      "camera_move": "ecu_face",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C24",
+      "t0": 40.45,
+      "t1": 42.09,
+      "spoken_text": "هنري فضل عايش 55 سنة",
+      "literal_visual": "A lifetime timeline ribbon scrolling horizontally, marking 55 years of Henry's life with milestones (birth, key events, death Year 2008). The number 55 glows gold at the center, illustrating Henry lived 55 years. Small photo icons mark each decade.",
+      "place": "lifetime_timeline",
+      "hero_prop_or_subject": "number_55_lifetime",
+      "walk_or_action": "lifetime_walk",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C25",
+      "t0": 42.5,
+      "t1": 44.42,
+      "spoken_text": "بيشوف أهله وصحابه كأنهم غرباء لأول",
+      "literal_visual": "A family gathering scene where the family members' faces are blurred or replaced with stranger masks, illustrating he sees his family and friends as strangers, first time. Henry sits alone at the table, looking confused. The mask effect is subtle but clear.",
+      "place": "family_gathering",
+      "hero_prop_or_subject": "family_as_strangers",
+      "walk_or_action": "stranger_awkward_gesture",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C26",
+      "t0": 44.42,
+      "t1": 46.26,
+      "spoken_text": "مرة لحد ما مات سنة 2008",
+      "literal_visual": "Henry's deathbed scene in 2008, with a pale light and the year 2008 boldly written on the wall behind him. The scene is peaceful, with a subtle upward fade to white, illustrating once until he died 2008. A single rose rests on the bed.",
+      "place": "death_2008",
+      "hero_prop_or_subject": "death_2008_scene",
+      "walk_or_action": "final_walk_away",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C27",
+      "t0": 46.72,
+      "t1": 48.28,
+      "spoken_text": "ومن حالته دي العالم كله فهم",
+      "literal_visual": "A globe or world map with connecting lines to Henry's condition, all surrounding figures have thought bubbles showing understanding. The center has Henry's hippocampus symbol, and rays of light spread outward, illustrating and from this state the whole world understood. The globe gently rotates.",
+      "place": "global_understanding",
+      "hero_prop_or_subject": "world_understanding",
+      "walk_or_action": "global_gesture",
+      "camera_move": "orbit_reveal",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    },
+    {
+      "id": "C28",
+      "t0": 48.28,
+      "t1": 49.21,
+      "spoken_text": "الذاكرة بتشتغل إزاي",
+      "literal_visual": "A flowing neural pathway visualization - glowing blue connections moving in a loop through a dark space, illustrating how memory works. The pathways light up sequentially like a circuit, with a small arrow indicating direction. Circuit-board aesthetic meets organic neural network.",
+      "place": "memory_laboratory",
+      "hero_prop_or_subject": "memory_workings",
+      "walk_or_action": "neural_pathway_traversal",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        2.2
+      ]
+    }
+  ]
+}
