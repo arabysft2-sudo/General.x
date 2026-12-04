@@ -16,7 +16,7 @@ inputs:
     default: 'opencode'
   critic_model:
     required: false
-    default: 'nvidia/meta/llama-3.2-11b-vision-instruct'
+    default: 'google/gemini-3.5-flash-lite'
   anthropic_api_key:
     required: false
   claude_oauth_token:
