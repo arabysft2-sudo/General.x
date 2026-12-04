@@ -1,8 +1,1 @@
-{
-  "project": "projects/sarajevo-1914",
-  "pass": 0,
-  "lang": "ar",
-  "round": 3,
-  "trigger_render": false,
-  "render_size": "1440x2560"
-}
+{"lang":"ar","pass":1,"project":"projects/sarajevo-1914","render_size":"1440x2560","round":1,"trigger_render":false}
