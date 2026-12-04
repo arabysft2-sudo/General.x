@@ -183,11 +183,11 @@
       "t0": 22.28,
       "t1": 24.37,
       "spoken_text": "في المستشفى وهو راجع من المستشفى",
-      "literal_visual": "Low tracking shot as open-top royal car drives back out of military hospital stone archway",
+      "literal_visual": "Push inside the bright hospital ward on Franz walking between the beds toward the car at the gate",
       "place": "military_hospital",
       "hero_prop_or_subject": "hospital_stone_gate_and_car",
-      "walk_or_action": "Archduke greets the last wounded officer, then the convertible pulls back out of hospital courtyard gate onto city road",
-      "camera_move": "ground_track",
+      "walk_or_action": "Franz walks between the beds toward the gate; the camera pushes in on him inside the ward",
+      "camera_move": "dolly_push_in",
       "elevation_y": [
         1.1,
         1.2

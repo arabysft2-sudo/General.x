@@ -19,7 +19,7 @@
 | C09 | 17.04–18.64 | بس القنبلة وقعت على الأرض وانفجرت | sarajevo_street | Camera drops with the bomb as it rolls and bursts behind the car | smoke_cloud_behind_car | crane_down |
 | C10 | 18.64–20.08 | وراهم ونجا الأرشيدوق | sarajevo_street | Sudden close-up: Franz startled but unhurt, turning to the smoke | archduke_shocked_face | ecu_face |
 | C11 | 20.50–22.28 | راح يكمل يومه وراح يزور الجرحى | military_hospital | Wide: Franz walks between the ward beds, reassuring the wounded | hospital_ward_beds_and_bandages | wide_establish |
-| C12 | 22.28–24.37 | في المستشفى وهو راجع من المستشفى | military_hospital | Track the car leaving the hospital stone gate back into the streets | hospital_stone_gate_and_car | ground_track |
+| C12 | 22.28–24.37 | في المستشفى وهو راجع من المستشفى | military_hospital | Push inside the bright ward on Franz walking between the beds toward the car | hospital_gate_and_car | dolly_push_in |
 | C13 | 24.62–25.90 | السواق غلط في الطريق | franz_josef_corner | Over the driver's shoulder: he stares, confused, at the fork | driver_confused_hands_at_fork | ots |
 | C14 | 26.22–27.33 | بدل ما يكمل على طول | franz_josef_corner | High shot: the wide open road straight ahead, empty; the car breaks right | wide_straight_avenue_vs_side_street | crane_up |
 | C15 | 27.53–28.80 | دخل شارع فرانز جوزيف | franz_josef_corner | Low tilt up to the blue iron sign on the corner: FRANZ JOSEF STR. | blue_metal_sign_franz_josef_str | low_tilt_up |
@@ -63,3 +63,12 @@
 - Driver look keys now face the camera/front (r1 looks pointed behind the car, turning him away = grey-ball back-of-head in C16); C13 ots shifted so the driver sits at the left edge, not centre.
 - Close-ups (C10/C16/C27) aim lower so faces sit above the caption band (r1 captions covered faces).
 - Caption spelling: source text is 'الجرحى' (correct, verified vs clean.json); the 'الجريحى' reading in one r1 still is treated as a possible engine shaping artifact, not a source error — no text change.
+
+## Round 3 (Pass 1 r3) — blind-critic NO on r2, root cause found
+- ROOT CAUSE of the grey-ball back-of-heads: driver + sophie had inter-place teleport WALKS at line:13 (400 D jumps) whose direction faced them -Z, away from the camera, for every corner shot. The place keys already teleport them with ry:0 (facing +Z/camera). The two walks are REMOVED. Franz had no such walk (he faced the camera all along); Gavrilo's walks are all short in-place steps.
+- C12 follow -> interior dolly_push_in: the follow camera sat outside the hospital (camOffset z=8) and the front wall (z=2.8, top y=3.0) blocked the sightline = empty grey frame in r1+r2. The new push camera sits inside the ward. SHOT_PLAN C12 move updated to match (ground_track -> dolly_push_in; ground_track still used by C06/C22).
+- C11 camera moved to a diagonal interior position (r2 interior camera was too close and cut Franz's face in half).
+- Close-ups pulled back so heads are whole: C08 ots, C10 ecu (9D), C16/C17 side angles isolating the driver, C25 ots, C27 push; C03 macro closer to the calendar so it fills the frame.
+- Ending C30–C32 cameras spread further apart (high-right / low-left / low-right) so the five ending framings read as distinct, not one repeated two-shot.
+- Dominoes laid FLAT on the map table (r1/r2 standing dominoes read as floating bars from the crane angle).
+- The black 34th sheet cell: the gate log reports the sheet is built with 33 tiles by design, so the 34th grid cell is a layout artifact, not a black film frame (no gate frame is black). Noted, not a film fix.

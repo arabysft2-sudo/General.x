@@ -270,12 +270,11 @@ export async function buildSet(THREE, scene, opts = {}) {
       const g = places.world_map_stage;
       box('world_map_stage', g, 'wood_furniture', 5.0, 0.2, 3.2, 0, 0.8, -1.0);
       plane('world_map_stage', g, signs['@map_europe'], 4.4, 3.3, 0, 0.92, -1.0, -Math.PI / 2);
-      // domino chain (red / blue / white) falling across the table
+      // domino chain (red / blue / white) lying flat on the map table (r3: standing dominoes read as floating bars from above)
       const domCols = ['domino_red', 'domino_blue', 'domino_white', 'domino_red', 'domino_blue', 'domino_red', 'domino_white', 'domino_blue'];
       domCols.forEach((key, i) => {
-        const lean = i < 5 ? -0.5 : 0;
-        const d = box('world_map_stage', g, key, 0.5, 1.1, 0.12, -3.5 + i * 0.95, 1.45, -1.0);
-        d.rotation.z = lean;
+        const d = box('world_map_stage', g, key, 0.5, 0.12, 1.1, -3.5 + i * 0.95, 0.98, -1.0);
+        d.rotation.y = (i % 2 ? 1 : -1) * 0.12;
       });
       // mechanical counter with the 20,000,000 face
       box('world_map_stage', g, 'counter_brass', 2.4, 0.7, 0.5, 0, 1.3, -3.2);
