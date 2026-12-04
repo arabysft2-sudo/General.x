@@ -210,7 +210,7 @@ export async function buildSet(THREE, scene, opts = {}) {
       cyl('sarajevo_street', g, 'metal_dark', 0.06, 0.08, 2.8, 3.2, 1.4, -1.5);
       const lampBall2 = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 10), matFor('sarajevo_street', 'lamp_warm'));
       lampBall2.position.set(3.2, 2.95, -1.5); lampBall2.name = 'set.lamp'; lampBall2.frustumCulled = false; g.add(lampBall2);
-      plane('sarajevo_street', g, signs['@calendar'], 1.1, 1.4, -1.6, 2.2, -3.55, 0);
+      plane('sarajevo_street', g, signs['@calendar'], 1.4, 1.75, -1.6, 2.2, -3.55, 0);   // r4: enlarged 1.1x1.4 -> 1.4x1.75 so 'JUNE 1914' reads without cut edges
     }
     // ---- military_hospital: ward beds, desk lamp, stone gate, corridor
     {
