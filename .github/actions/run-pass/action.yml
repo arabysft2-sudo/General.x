@@ -28,6 +28,8 @@ inputs:
     required: false
   sandbase_api_key:
     required: false
+  nvidia_api_key:
+    required: false
 
 runs:
   using: 'composite'
@@ -106,6 +108,7 @@ runs:
         OPENAI_BASE_URL: ${{ inputs.qwen_base_url }}
         KILO_API_KEY: ${{ inputs.kilo_api_key }}
         SANDBASE_API_KEY: ${{ inputs.sandbase_api_key }}
+        NVIDIA_API_KEY: ${{ inputs.nvidia_api_key }}
         CZ_PYTHON: ${{ github.workspace }}/.venv/bin/python3
         CZ_BLENDER: /usr/local/bin/blender
       run: |
