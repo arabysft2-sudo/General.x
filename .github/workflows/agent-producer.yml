@@ -30,7 +30,7 @@ on:
       critic_model:
         description: 'Vision model for Blind Critic (Passes 1-5)'
         required: false
-        default: 'nvidia/meta/llama-3.2-11b-vision-instruct'
+        default: 'google/gemini-3.5-flash-lite'
       start_pass:
         description: 'Start from Pass (0=Clause Director, 1=Build, 2=Camera, 3=Blender Env, 4=Post, 5=Shading)'
         required: true
