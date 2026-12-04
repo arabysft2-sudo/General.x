@@ -145,4 +145,5 @@ export default {
     { t0: 44.5, t1: 46.72, camera: { move: 'push', from: { pos: [-399.3, 1.8, -12.5], target: [-399, 2.2, -2], fov: 26 }, to: { pos: [-399.3, 1.8, -13.5], target: [-399, 2.2, -2], fov: 26 }, roll: [1, 3] } },
     { t0: 46.72, t1: 49.21, camera: { move: 'park', pos: [-400, 3.4, -17.5], target: [-400, 2.2, -10], fov: 30, roll: [0, 0] } },
   ],
+  captions: 'words',
 };
