@@ -1,1 +1,1 @@
-{ "project": "projects/henry-molaison", "pass": 1, "lang": "ar", "round": 2, "trigger_render": false }
+{ "project": "projects/henry-molaison", "pass": 2, "lang": "ar", "round": 1, "trigger_render": false, "render_size": "1440x2560" }

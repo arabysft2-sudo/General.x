@@ -121,29 +121,65 @@ export default {
     },
   },
   shots: [
-    { t0: 0, t1: 2.0, camera: { move: 'push', from: { pos: [-0.3, 1.8, 10.5], target: [-1, 2.2, -2], fov: 24 }, to: { pos: [-0.3, 1.8, 9.2], target: [-1, 2.2, -2], fov: 24 }, roll: [2, 4] } },
-    { t0: 2.0, t1: 4.0, camera: { move: 'push', from: { pos: [0.6, 2.0, 12.5], target: [0.1, 2.3, -2], fov: 26 }, to: { pos: [0.6, 2.0, 11.5], target: [0.1, 2.3, -2], fov: 26 }, roll: [-2, 0] } },
-    { t0: 4.0, t1: 6.0, camera: { move: 'push', from: { pos: [-1.7, 1.8, 10.5], target: [-1, 2.2, -2], fov: 26 }, to: { pos: [-1.7, 1.8, 9.3], target: [-1, 2.2, -2], fov: 26 }, roll: [0, -3] } },
-    { t0: 6.0, t1: 8.5, camera: { move: 'park', pos: [0, 3.4, 17], target: [0, 2.2, -10], fov: 30, roll: [0, 0] } },
-    { t0: 8.5, t1: 11.0, camera: { move: 'push', from: { pos: [-0.3, 1.8, 10.5], target: [-1, 2.2, -2], fov: 26 }, to: { pos: [-0.3, 1.8, 9.2], target: [-1, 2.2, -2], fov: 26 }, roll: [3, 1] } },
-    { t0: 11.0, t1: 13.5, camera: { move: 'push', from: { pos: [0.6, 2.0, 12.5], target: [0.1, 2.3, -2], fov: 26 }, to: { pos: [0.6, 2.0, 11.5], target: [0.1, 2.3, -2], fov: 26 }, roll: [-3, 0] } },
-    { t0: 13.5, t1: 15.0, camera: { move: 'push', from: { pos: [-1.7, 1.8, 10.5], target: [-1, 2.2, -2], fov: 26 }, to: { pos: [-1.7, 1.8, 9.3], target: [-1, 2.2, -2], fov: 26 }, roll: [1, 3] } },
-    { t0: 15.0, t1: 16.77, camera: { move: 'push', from: { pos: [-0.3, 1.8, 10.5], target: [-1, 2.2, -2], fov: 26 }, to: { pos: [-0.3, 1.8, 9.2], target: [-1, 2.2, -2], fov: 26 }, roll: [2, 1] } },
-    { t0: 16.77, t1: 19.0, camera: { move: 'push', from: { pos: [398.5, 1.8, 10.0], target: [399, 2.2, -2], fov: 24 }, to: { pos: [398.5, 1.8, 8.8], target: [399, 2.2, -2], fov: 24 }, roll: [1, 3] } },
-    { t0: 19.0, t1: 21.0, camera: { move: 'push', from: { pos: [400, 2.0, 12.5], target: [400.2, 2.3, -2], fov: 26 }, to: { pos: [400, 2.0, 11.5], target: [400.2, 2.3, -2], fov: 26 }, roll: [-3, 0] } },
-    { t0: 21.0, t1: 23.33, camera: { move: 'push', from: { pos: [398.7, 1.8, 10.0], target: [399, 2.2, -2], fov: 26 }, to: { pos: [398.7, 1.8, 8.8], target: [399, 2.2, -2], fov: 26 }, roll: [2, 1] } },
-    { t0: 23.33, t1: 25.5, camera: { move: 'push', from: { pos: [399.3, 1.8, -389.0], target: [399, 2.4, -402], fov: 26 }, to: { pos: [399.3, 1.8, -387.7], target: [399, 2.4, -402], fov: 26 }, roll: [1, 3] } },
-    { t0: 25.5, t1: 28.0, camera: { move: 'push', from: { pos: [400.6, 2.0, -387.5], target: [400, 2.3, -402], fov: 26 }, to: { pos: [400.6, 2.0, -388.5], target: [400, 2.3, -402], fov: 26 }, roll: [-2, 0] } },
-    { t0: 28.0, t1: 30.5, camera: { move: 'orbit', who: 'family', az0: -12, az1: 12, el: 12, dist: 12, height: 1.9, fov: 26, roll: [0, -3] } },
-    { t0: 30.5, t1: 32.5, camera: { move: 'push', from: { pos: [398.4, 1.8, -389.0], target: [399, 2.4, -402], fov: 26 }, to: { pos: [398.4, 1.8, -387.7], target: [399, 2.4, -402], fov: 26 }, roll: [3, 1] } },
-    { t0: 32.5, t1: 34.8, camera: { move: 'park', pos: [398.4, 1.9, -389.0], target: [399, 2.6, -400], fov: 26, roll: [1, -1] } },
-    { t0: 34.8, t1: 37.0, camera: { move: 'push', from: { pos: [397.3, 2.0, -387.5], target: [397.5, 2.3, -401], fov: 26 }, to: { pos: [397.3, 2.0, -388.5], target: [397.5, 2.3, -401], fov: 26 }, roll: [-3, 0] } },
-    { t0: 37.0, t1: 38.5, camera: { move: 'push', from: { pos: [396.3, 1.8, -389.0], target: [396, 2.2, -400], fov: 26 }, to: { pos: [396.3, 1.8, -387.7], target: [396, 2.2, -400], fov: 26 }, roll: [2, 1] } },
-    { t0: 38.5, t1: 40.45, camera: { move: 'park', pos: [400, 3.4, -386.5], target: [398, 2.2, -404], fov: 30, roll: [0, 0] } },
-    { t0: 40.45, t1: 42.5, camera: { move: 'push', from: { pos: [-399.4, 2.0, -12.5], target: [-400, 2.3, -2], fov: 26 }, to: { pos: [-399.4, 2.0, -13.5], target: [-400, 2.3, -2], fov: 26 }, roll: [-2, 0] } },
-    { t0: 42.5, t1: 44.5, camera: { move: 'orbit', who: 'family', az0: -12, az1: 12, el: 12, dist: 12, height: 1.9, fov: 26, roll: [0, -3] } },
-    { t0: 44.5, t1: 46.72, camera: { move: 'push', from: { pos: [-399.3, 1.8, -12.5], target: [-399, 2.2, -2], fov: 26 }, to: { pos: [-399.3, 1.8, -13.5], target: [-399, 2.2, -2], fov: 26 }, roll: [1, 3] } },
-    { t0: 46.72, t1: 49.21, camera: { move: 'park', pos: [-400, 3.4, -17.5], target: [-400, 2.2, -10], fov: 30, roll: [0, 0] } },
+    // Pass 2 (camera) — 28 clause-level shots per SHOT_PLAN + ricksclips grammar.
+    // All cameras on the FRONT (+Z) side of the characters so faces are visible (fixes back-of-head).
+    // Home2 cameras flipped from -Z to +Z. No orbit (swings behind). ECU/macro kept at ~7 D so set stays visible.
+    // C01 wide_establish (home) 0.00-1.94
+    { t0: 0, t1: 1.94, camera: { move: 'park', pos: [-0.5, 3.0, 14], target: [-1, 2.0, -2], fov: 32 } },
+    // C02 dolly_push_in (home) 1.94-3.75
+    { t0: 1.94, t1: 3.75, camera: { move: 'push', from: { pos: [0.5, 2.0, 12], target: [0, 2.2, -2], fov: 26 }, to: { pos: [0.5, 2.0, 10], target: [0, 2.2, -2], fov: 26 } } },
+    // C03 macro_insert (home) 3.75-6.08
+    { t0: 3.75, t1: 6.08, camera: { move: 'push', from: { pos: [-0.5, 2.2, 8], target: [-1, 2.4, -2], fov: 22 }, to: { pos: [-0.5, 2.2, 7], target: [-1, 2.4, -2], fov: 22 } } },
+    // C04 crane_down (home) 6.08-8.04 — push high to low
+    { t0: 6.08, t1: 8.04, camera: { move: 'push', from: { pos: [0, 4.5, 11], target: [0, 2.2, -2], fov: 26 }, to: { pos: [0, 2.0, 9], target: [0, 2.2, -2], fov: 26 } } },
+    // C05 ots (home) 8.04-9.23 — two-shot, Henry foreground left, family right
+    { t0: 8.04, t1: 9.23, camera: { move: 'push', from: { pos: [-3, 2.2, 8], target: [0, 2.2, -2], fov: 26 }, to: { pos: [-2.5, 2.2, 7], target: [0, 2.2, -2], fov: 26 } } },
+    // C06 low_tilt_up (home) 9.23-11.68
+    { t0: 9.23, t1: 11.68, camera: { move: 'park', pos: [0.5, 1.0, 10], target: [-1, 3.0, -2], fov: 28 } },
+    // C07 crane_up (home) 11.68-13.38 — push low to high
+    { t0: 11.68, t1: 13.38, camera: { move: 'push', from: { pos: [0, 1.8, 10], target: [-1, 2.2, -2], fov: 26 }, to: { pos: [0, 3.5, 12], target: [-1, 2.2, -2], fov: 26 } } },
+    // C08 ecu_face (home) 13.38-14.69 — close but ~7 D so set stays visible (fixes p03 95% fill)
+    { t0: 13.38, t1: 14.69, camera: { move: 'push', from: { pos: [-0.5, 2.0, 7.5], target: [-1, 2.4, -2], fov: 24 }, to: { pos: [-0.5, 2.0, 6.5], target: [-1, 2.4, -2], fov: 24 } } },
+    // C09 ground_track (home) 14.69-16.00 — lateral push along Henry's walk
+    { t0: 14.69, t1: 16.0, camera: { move: 'push', from: { pos: [-2.5, 1.8, 9], target: [-1, 2.2, -2], fov: 26 }, to: { pos: [1.5, 1.8, 9], target: [-1, 2.2, -2], fov: 26 } } },
+    // C10 orbit_reveal→frontal push (OR) 16.00-18.03
+    { t0: 16.0, t1: 18.03, camera: { move: 'push', from: { pos: [398, 2.0, 10], target: [399, 2.2, -2], fov: 26 }, to: { pos: [398, 2.0, 8.5], target: [399, 2.2, -2], fov: 26 } } },
+    // C11 wide_establish (OR) 18.03-19.68
+    { t0: 18.03, t1: 19.68, camera: { move: 'park', pos: [400, 3.5, 14], target: [400, 2.0, -2], fov: 32 } },
+    // C12 macro_insert (OR) 19.68-21.71
+    { t0: 19.68, t1: 21.71, camera: { move: 'push', from: { pos: [400, 2.2, 8], target: [401, 2.4, -2], fov: 22 }, to: { pos: [400, 2.2, 7], target: [401, 2.4, -2], fov: 22 } } },
+    // C13 low_tilt_up (OR) 21.71-23.33
+    { t0: 21.71, t1: 23.33, camera: { move: 'park', pos: [399, 1.2, 10], target: [400, 3.0, -2], fov: 28 } },
+    // C14 crane_up (ward) 23.33-25.25 — push low to high, front side
+    { t0: 23.33, t1: 25.25, camera: { move: 'push', from: { pos: [399, 1.8, -390], target: [399, 2.2, -402], fov: 26 }, to: { pos: [399, 3.5, -388], target: [399, 2.2, -402], fov: 26 } } },
+    // C15 ots (ward) 25.25-26.64 — two-shot, family foreground, Henry beyond
+    { t0: 25.25, t1: 26.64, camera: { move: 'push', from: { pos: [402, 2.2, -392], target: [399, 2.2, -402], fov: 26 }, to: { pos: [401.5, 2.2, -393], target: [399, 2.2, -402], fov: 26 } } },
+    // C16 dolly_push_in (ward) 26.64-28.28 — pushes in as Henry walks
+    { t0: 26.64, t1: 28.28, camera: { move: 'push', from: { pos: [398, 2.0, -390], target: [398, 2.2, -401], fov: 26 }, to: { pos: [398, 2.0, -392], target: [398, 2.2, -401], fov: 26 } } },
+    // C17 macro_insert (ward) 28.28-30.22
+    { t0: 28.28, t1: 30.22, camera: { move: 'push', from: { pos: [399, 2.2, -393], target: [399, 2.4, -401], fov: 22 }, to: { pos: [399, 2.2, -394], target: [399, 2.4, -401], fov: 22 } } },
+    // C18 wide_establish (ward) 30.22-31.69 — wide, all four in frame (fixes p08 edge cut)
+    { t0: 30.22, t1: 31.69, camera: { move: 'park', pos: [400, 3.5, -386], target: [400, 2.0, -402], fov: 32 } },
+    // C19 crane_down (ward) 31.69-33.45 — push high to low
+    { t0: 31.69, t1: 33.45, camera: { move: 'push', from: { pos: [399, 4.0, -390], target: [399, 2.2, -402], fov: 26 }, to: { pos: [399, 2.0, -392], target: [399, 2.2, -402], fov: 26 } } },
+    // C20 orbit_reveal→frontal push (ward) 33.45-35.45
+    { t0: 33.45, t1: 35.45, camera: { move: 'push', from: { pos: [398, 2.0, -390], target: [397, 2.2, -401], fov: 26 }, to: { pos: [398, 2.0, -392], target: [397, 2.2, -401], fov: 26 } } },
+    // C21 wide_establish (ward) 35.45-36.60
+    { t0: 35.45, t1: 36.6, camera: { move: 'park', pos: [397, 3.0, -388], target: [397, 2.2, -401], fov: 30 } },
+    // C22 ground_track (ward) 36.60-38.41 — lateral push along Scoville's walk
+    { t0: 36.6, t1: 38.41, camera: { move: 'push', from: { pos: [395, 1.8, -390], target: [397, 2.2, -401], fov: 26 }, to: { pos: [399, 1.8, -390], target: [397, 2.2, -401], fov: 26 } } },
+    // C23 ecu_face (ward) 38.41-40.45 — close but ~7-8 D so set stays visible
+    { t0: 38.41, t1: 40.45, camera: { move: 'push', from: { pos: [397, 2.0, -393], target: [397, 2.4, -401], fov: 24 }, to: { pos: [397, 2.0, -394], target: [397, 2.4, -401], fov: 24 } } },
+    // C24 dolly_push_in (home2) 40.45-42.50 — FRONT SIDE (+Z), fixes back-of-head
+    { t0: 40.45, t1: 42.5, camera: { move: 'push', from: { pos: [-399, 2.0, 10], target: [-399, 2.2, -2], fov: 26 }, to: { pos: [-399, 2.0, 8.5], target: [-399, 2.2, -2], fov: 26 } } },
+    // C25 macro_insert (home2) 42.50-44.42 — FRONT, on family face (fixes p05)
+    { t0: 42.5, t1: 44.42, camera: { move: 'push', from: { pos: [-400, 2.2, 8], target: [-400, 2.4, -3], fov: 22 }, to: { pos: [-400, 2.2, 7], target: [-400, 2.4, -3], fov: 22 } } },
+    // C26 crane_down (home2) 44.42-46.72 — push high to low, FRONT side
+    { t0: 44.42, t1: 46.72, camera: { move: 'push', from: { pos: [-400, 4.0, 10], target: [-400, 2.2, -2], fov: 26 }, to: { pos: [-400, 2.0, 8], target: [-400, 2.2, -2], fov: 26 } } },
+    // C27 orbit_reveal→frontal push (home2) 46.72-48.28
+    { t0: 46.72, t1: 48.28, camera: { move: 'push', from: { pos: [-399, 2.0, 10], target: [-399, 2.2, -2], fov: 26 }, to: { pos: [-399, 2.0, 8.5], target: [-399, 2.2, -2], fov: 26 } } },
+    // C28 wide_establish (home2) 48.28-49.21 — held final shot
+    { t0: 48.28, t1: 49.21, camera: { move: 'park', pos: [-400, 3.5, 14], target: [-400, 2.0, -2], fov: 32 } },
   ],
   captions: 'words',
 };
