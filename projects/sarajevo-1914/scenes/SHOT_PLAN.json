@@ -1,0 +1,518 @@
+{
+  "project": "sarajevo-1914",
+  "camera_style": "Empirical 254-Shot RicksClips DNA (Vertical Crane + Macro Inserts + Callback Ending)",
+  "clauses": [
+    {
+      "id": "C01",
+      "t0": 0.01,
+      "t1": 0.81,
+      "spoken_text": "في يوم واحد",
+      "literal_visual": "Opening mid-action on 1914 open-top car driver hands turning wooden steering wheel sharply right",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "wooden_steering_wheel_1914",
+      "walk_or_action": "driver hands sharply turn wooden steering wheel right",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.6,
+        1.5
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C02",
+      "t0": 1.09,
+      "t1": 2.58,
+      "spoken_text": "غلطة واحدة صغيرة",
+      "literal_visual": "Extreme macro on vintage car front tire swerving right across white straight-only road arrow",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "car_wheel_and_painted_straight_arrow",
+      "walk_or_action": "front right tire swerves off white painted straight arrow on cobblestones",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        0.4,
+        0.4
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C03",
+      "t0": 2.76,
+      "t1": 4.11,
+      "spoken_text": "ولّعت العالم كله",
+      "literal_visual": "Spark under tire transforms into 3D world map rising to aerial view as continents ignite in orange flame",
+      "place": "world_map_stage",
+      "hero_prop_or_subject": "3d_glowing_world_map_ignition",
+      "walk_or_action": "spark from wheel ignites 3D relief world map bursting into warm orange glow",
+      "camera_move": "crane_up",
+      "elevation_y": [
+        1.8,
+        12.0
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C04",
+      "t0": 4.66,
+      "t1": 6.75,
+      "spoken_text": "28 يونيو 1914",
+      "literal_visual": "Macro close-up on vintage wall calendar flipping to bold readable date 28 JUNE 1914",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "wall_calendar_28_june_1914",
+      "walk_or_action": "vintage paper wall calendar pages flip rapidly and lock onto 28 JUNE 1914",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.8,
+        1.8
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C05",
+      "t0": 6.98,
+      "t1": 7.76,
+      "spoken_text": "مدينة سراييفو",
+      "literal_visual": "Aerial crane-down over red-roofed Sarajevo buildings and stone bridge into bustling 1914 parade street",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "sarajevo_red_roofs_and_stone_bridge",
+      "walk_or_action": "crowd waves flags along stone bridge and sunlit Sarajevo boulevard",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        14.0,
+        2.2
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C06",
+      "t0": 8.14,
+      "t1": 11.32,
+      "spoken_text": "الأرشيدوق فرانز فرديناند ولي عهد إمبراطورية النمسا والمجر",
+      "literal_visual": "Heroic low-angle tilt-up on Archduke Franz Ferdinand in royal blue uniform and green-feathered helmet waving",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "archduke_feathered_helmet_uniform",
+      "walk_or_action": "Archduke Franz Ferdinand waves proudly from open car in blue uniform and green-plumed helmet",
+      "camera_move": "low_tilt_up",
+      "elevation_y": [
+        0.8,
+        2.2
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C07",
+      "t0": 11.67,
+      "t1": 14.1,
+      "spoken_text": "ركب عربية مكشوفة مع مراته صوفيا في زيارة رسمية",
+      "literal_visual": "Low ground tracking shot following black 1914 open-top motorcade car with Archduke and Sophie in white hat",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "open_top_vintage_car_1914",
+      "walk_or_action": "vintage black convertible drives along parade route with Sophie waving beside him",
+      "camera_move": "ground_track",
+      "elevation_y": [
+        1.2,
+        1.3
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C08",
+      "t0": 14.59,
+      "t1": 16.69,
+      "spoken_text": "الصبح بدري واحد رمى قنبلة على العربية",
+      "literal_visual": "Over-the-shoulder shot from behind crowd conspirator throwing sparking black cartoon bomb toward motorcade",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "lit_black_sphere_bomb",
+      "walk_or_action": "young conspirator in crowd throws lit black spherical bomb toward open car",
+      "camera_move": "ots",
+      "elevation_y": [
+        1.7,
+        1.7
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C09",
+      "t0": 17.04,
+      "t1": 18.97,
+      "spoken_text": "بس القنبلة وقعت على الأرض وانفجرت وراهم",
+      "literal_visual": "Camera dives down with bouncing bomb exploding in cartoon orange smoke cloud safely behind moving car",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "smoke_cloud_behind_car",
+      "walk_or_action": "bomb bounces off car onto cobblestones and bursts into stylized orange smoke puff behind them",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        5.0,
+        1.1
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C10",
+      "t0": 19.3,
+      "t1": 20.08,
+      "spoken_text": "ونجا الأرشيدوق",
+      "literal_visual": "Sudden ECU on Archduke Franz Ferdinand wide-eyed glancing back at smoke cloud, shaken but unharmed",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "archduke_shocked_face",
+      "walk_or_action": "Archduke whips head back with wide eyes checking smoke then exhales relieved",
+      "camera_move": "ecu_face",
+      "elevation_y": [
+        1.8,
+        1.8
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C11",
+      "t0": 20.5,
+      "t1": 22.75,
+      "spoken_text": "راح يكمل يومه وراح يزور الجرحى في المستشفى",
+      "literal_visual": "Dissolve to sunlit 1914 military hospital ward as Archduke walks down aisle greeting bandaged wounded officers",
+      "place": "military_hospital",
+      "hero_prop_or_subject": "hospital_ward_beds_and_bandages",
+      "walk_or_action": "Archduke walks along hospital ward corridor visiting bandaged officers",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        1.9
+      ],
+      "transition": "dissolve"
+    },
+    {
+      "id": "C12",
+      "t0": 23.34,
+      "t1": 24.37,
+      "spoken_text": "وهو راجع من المستشفى",
+      "literal_visual": "Low tracking shot as open-top royal car drives back out of military hospital stone archway",
+      "place": "military_hospital",
+      "hero_prop_or_subject": "hospital_stone_gate_and_car",
+      "walk_or_action": "convertible pulls back out of hospital courtyard gate onto city road",
+      "camera_move": "ground_track",
+      "elevation_y": [
+        1.1,
+        1.2
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C13",
+      "t0": 24.62,
+      "t1": 25.9,
+      "spoken_text": "السواق غلط في الطريق",
+      "literal_visual": "Over-the-shoulder behind nervous driver staring at confusing Sarajevo road junction",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "driver_confused_hands_at_fork",
+      "walk_or_action": "driver leans forward squinting anxiously at forked street intersection",
+      "camera_move": "ots",
+      "elevation_y": [
+        1.7,
+        1.7
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C14",
+      "t0": 26.22,
+      "t1": 27.33,
+      "spoken_text": "بدل ما يكمل على طول",
+      "literal_visual": "High crane-up revealing wide clear main boulevard going straight while royal car turns right into narrow street",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "wide_straight_avenue_vs_side_street",
+      "walk_or_action": "royal car swerves right into narrow lane instead of wide empty main avenue",
+      "camera_move": "crane_up",
+      "elevation_y": [
+        2.5,
+        13.0
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C15",
+      "t0": 27.53,
+      "t1": 28.8,
+      "spoken_text": "دخل شارع فرانز جوزيف",
+      "literal_visual": "Low-angle tilt-up to crisp blue enamel European street sign reading FRANZ JOSEF STR. on corner building",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "blue_metal_sign_franz_josef_str",
+      "walk_or_action": "camera tilts up stone building corner to crisp blue street sign FRANZ JOSEF STR.",
+      "camera_move": "low_tilt_up",
+      "elevation_y": [
+        1.2,
+        3.6
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C16",
+      "t0": 28.99,
+      "t1": 29.65,
+      "spoken_text": "الشارع الغلط",
+      "literal_visual": "Wide shot of narrow cobblestone Franz Josef Street as royal car enters wrong cramped lane",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "narrow_crowded_side_street",
+      "walk_or_action": "open car wedges slowly into cramped cobblestone side street full of bystanders",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        2.0,
+        2.0
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C17",
+      "t0": 30.08,
+      "t1": 30.84,
+      "spoken_text": "واكتشف الغلطة",
+      "literal_visual": "Tight ECU reaction on driver eyes snapping wide open in sudden panic at his wrong turn",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "driver_panicked_eyes",
+      "walk_or_action": "driver gasps with huge wide eyes realizing he took the wrong turn",
+      "camera_move": "ecu_face",
+      "elevation_y": [
+        1.7,
+        1.7
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C18",
+      "t0": 31.06,
+      "t1": 32.29,
+      "spoken_text": "فوقف العربية عشان يرجع",
+      "literal_visual": "Macro insert on driver hand yanking vintage brass gear shifter into reverse while car stalls",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "brass_gear_lever_and_exhaust_puff",
+      "walk_or_action": "driver yanks brass gear lever into reverse as car brakes hard with white exhaust puff",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.0,
+        1.0
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C19",
+      "t0": 32.61,
+      "t1": 34.42,
+      "spoken_text": "والصدفة الغريبة جافريلو برينسيب",
+      "literal_visual": "Smooth 3D orbit revealing young Gavrilo Princip in gray jacket turning his head in disbelief on sidewalk",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "gavrilo_princip_gray_coat",
+      "walk_or_action": "Gavrilo Princip in gray coat and cap turns slowly on sidewalk noticing the stalled car",
+      "camera_move": "orbit_reveal",
+      "elevation_y": [
+        1.7,
+        1.7
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C20",
+      "t0": 34.75,
+      "t1": 36.68,
+      "spoken_text": "الشاب اللي كان من ضمن اللي خططوا يغتالوه",
+      "literal_visual": "Cool-blue flashback dolly-in on four conspirators gathered over Sarajevo map and brass lamp planning the plot",
+      "place": "conspirator_room",
+      "hero_prop_or_subject": "sarajevo_map_table_and_lamp",
+      "walk_or_action": "four young conspirators huddle around dim blue-lit table pointing at Sarajevo street map",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.9,
+        1.6
+      ],
+      "transition": "dissolve"
+    },
+    {
+      "id": "C21",
+      "t0": 37.01,
+      "t1": 39.26,
+      "spoken_text": "كان واقف قدام محل بقالة في نفس الشارع",
+      "literal_visual": "Wide street shot of Gavrilo standing right outside readable SCHILLER'S DELI grocery shopfront on same corner",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "schillers_deli_shopfront",
+      "walk_or_action": "Gavrilo stands outside SCHILLER'S DELI grocery shopfront holding a wrapped sandwich",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        1.8,
+        1.8
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C22",
+      "t0": 39.52,
+      "t1": 40.86,
+      "spoken_text": "وكان خلاص فقد الأمل ومشي",
+      "literal_visual": "Low tracking shot of dejected Gavrilo walking slowly away with slumped shoulders after giving up hope",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "slumped_walking_silhouette",
+      "walk_or_action": "defeated Gavrilo drops shoulders and walks slowly away along cobblestone sidewalk",
+      "camera_move": "ground_track",
+      "elevation_y": [
+        1.2,
+        1.2
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C23",
+      "t0": 41.42,
+      "t1": 43.31,
+      "spoken_text": "لقى العربية واقفة قدامه على بعد مترين",
+      "literal_visual": "Crane-down showing glowing white 2m distance marker on cobblestones between Gavrilo and stalled open car",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "glowing_2m_distance_line",
+      "walk_or_action": "top-down crane reveals glowing white 2m measurement line between Gavrilo boots and stopped royal car",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        6.5,
+        1.8
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C24",
+      "t0": 43.61,
+      "t1": 45.67,
+      "spoken_text": "طلع المسدس وضرب رصاصتين",
+      "literal_visual": "Fast dramatic push-in on Gavrilo stepping up with pistol firing two stylized golden light flashes and smoke",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "vintage_pistol_and_muzzle_flash",
+      "walk_or_action": "Gavrilo steps forward raising pistol as two bright stylized cartoon light flashes and smoke puffs fire",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.6,
+        1.6
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C25",
+      "t0": 46.13,
+      "t1": 48.51,
+      "spoken_text": "الأولى في رقبة الأرشيدوق والتانية في بطن صوفيا",
+      "literal_visual": "Stylized non-graphic macro insert of Archduke feathered helmet and Sophie white hat landing on cobblestones",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "fallen_plumed_helmet_and_white_hat",
+      "walk_or_action": "Archduke green-feathered helmet and Sophie white hat fall in slow motion onto cobblestones (non-graphic)",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        0.45,
+        0.45
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C26",
+      "t0": 48.99,
+      "t1": 50.17,
+      "spoken_text": "ماتوا الاتنين في نفس اليوم",
+      "literal_visual": "Wide solemn shot of stopped royal car surrounded by frozen bystanders as lighting shifts to cold gray",
+      "place": "franz_josef_corner",
+      "hero_prop_or_subject": "frozen_silent_motorcade_crowd",
+      "walk_or_action": "crowd stands frozen in silence around stopped car as warm daylight drains to cold slate gray",
+      "camera_move": "wide_establish",
+      "elevation_y": [
+        2.4,
+        2.6
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C27",
+      "t0": 50.7,
+      "t1": 53.63,
+      "spoken_text": "الغلطة دي لفة غلط في شارع كانت الشرارة",
+      "literal_visual": "Callback to shot 1: right-turned car wheel morphs into glowing spark igniting a racing fuse line",
+      "place": "world_map_stage",
+      "hero_prop_or_subject": "turned_wheel_spark_into_fuse",
+      "walk_or_action": "visual callback: right-turned car wheel transforms into burning match lighting long gunpowder fuse",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.3,
+        1.2
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C28",
+      "t0": 54.06,
+      "t1": 55.83,
+      "spoken_text": "النمسا أعلنت الحرب على صربيا",
+      "literal_visual": "Crane-down onto 3D European war map as crimson Austria-Hungary domino topples into Serbia",
+      "place": "world_map_stage",
+      "hero_prop_or_subject": "austria_serbia_3d_dominoes",
+      "walk_or_action": "3D map block labeled AUSTRIA glows crimson and tips forward striking SERBIA block",
+      "camera_move": "crane_down",
+      "elevation_y": [
+        7.0,
+        2.5
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C29",
+      "t0": 56.15,
+      "t1": 58.02,
+      "spoken_text": "والتحالفات جرت أوروبا كلها",
+      "literal_visual": "Dramatic crane-up over 3D Europe map as cascading alliance dominoes fall one by one engulfing continent in red",
+      "place": "world_map_stage",
+      "hero_prop_or_subject": "europe_flag_domino_chain",
+      "walk_or_action": "giant 3D European alliance domino blocks topple in rapid cascade turning whole map burning red",
+      "camera_move": "crane_up",
+      "elevation_y": [
+        2.5,
+        13.0
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C30",
+      "t0": 58.33,
+      "t1": 59.84,
+      "spoken_text": "وبدأت الحرب العالمية الأولى",
+      "literal_visual": "Low-angle tilt-up over silhouetted 1914 helmets along misty trench horizon under towering red smoke clouds",
+      "place": "world_map_stage",
+      "hero_prop_or_subject": "ww1_helmets_and_crimson_sky",
+      "walk_or_action": "rows of stylized 1914 cartoon helmets silhouetted across trench ridge beneath dramatic crimson smoke sky",
+      "camera_move": "low_tilt_up",
+      "elevation_y": [
+        0.7,
+        2.8
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C31",
+      "t0": 60.21,
+      "t1": 61.57,
+      "spoken_text": "20 مليون ماتوا",
+      "literal_visual": "Extreme macro insert on vintage mechanical counter spinning rapidly and locking hard on 20,000,000",
+      "place": "world_map_stage",
+      "hero_prop_or_subject": "mechanical_counter_20000000",
+      "walk_or_action": "brass mechanical flip-counter spins rapidly and slams shut on stark number 20,000,000",
+      "camera_move": "macro_insert",
+      "elevation_y": [
+        1.5,
+        1.5
+      ],
+      "transition": "hard_cut"
+    },
+    {
+      "id": "C32",
+      "t0": 62.18,
+      "t1": 64.26,
+      "spoken_text": "غلطة واحدة غيرت التاريخ كله",
+      "literal_visual": "Held closing callback shot on the 1914 steering wheel turned right while glowing orange world burns beyond windshield",
+      "place": "sarajevo_street",
+      "hero_prop_or_subject": "callback_turned_steering_wheel_burning_horizon",
+      "walk_or_action": "held final shot: vintage steering wheel still turned right with burning 3D world glowing through windshield",
+      "camera_move": "dolly_push_in",
+      "elevation_y": [
+        1.6,
+        1.55
+      ],
+      "transition": "end"
+    }
+  ]
+}
